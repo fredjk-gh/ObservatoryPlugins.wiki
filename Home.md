@@ -4,6 +4,13 @@ These plugins are intended for use with [Xjph/ObservatoryCore](https://github.co
 
 The sections below give a brief summary of each plugin. Take a look at each plugin's details page for more detail, tips, troubleshooting and changelog. If you have ideas for any plugin, please file an issue.
 
+# Installation
+
+The download is an `.eop` file.
+
+*  If you installed Observatory Core via the installer, just close Observatory Core and double click the `.eop` file. Observatory Core will launch, and unpack the plugin (and any dependencies) for you. If you have more than one plugin to install, close Observatory Core and repeat.
+*  If you installed Observatory Core via a `.zip` package, simply copy the `.eop` file(s) into the `.\plugins` sub-folder of your installation location and re-launch Observatory Core.
+
 # Aggregator
 
 *  Status: Unreleased
