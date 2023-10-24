@@ -1,0 +1,143 @@
+Stat Scanner is your own personal record book of personal bests but can also compares your discoveries against one of two sets of galactic records provided by edastro.com:
+
+*  Proc-Gen only galactic records -- no hand-placed objects are included as many of those have unbeatable records
+*  All galactic records -- including hand-placed objects.
+
+In addition to many of the biggest, smallest, fastest and slowest objects you've found, you can also track the number of undiscovered systems you have visited, how many regions you've visited, track codex discoveries by region and category, track how many Odyssey bios you've found in a single system or single body, and more. And more things are being added all the time.
+
+# Tips
+
+*  Changing most settings requires a read-all to take effect to re-generate the content stored in the plugins' internal database. If something didn't work, click `Read All` and see if it fixes it.
+*  When launching Observatory Core, it displays a summary of all your personal bests to date.
+*  After updating the plugin, you should:
+   *  Review new settings, make adjustments.
+   *  Run `Read All`.
+
+# Settings Explained
+
+There are a lot of Settings. Take a look at recommended settings (as of Oct. 2023):
+![image](https://github.com/fredjk-gh/ObservatoryPlugins/assets/54195004/343a0ff6-91c0-47bb-8a5f-9e4cb68858a8)
+
+*  Near Maximum/Minimum record threshold %
+   *   These two settings control how the "near galactic record" behavior works. The plugin will inform you if you are within X% of a record based on these settings. In both cases, setting the value to 0 will disable the feature.
+   *   Maximum threshold % can be: 0 .. 10, increments of 1
+   *   Minimum threshold % can be: 0 .. 20, increments of 1
+   *   WARNING: Setting these values to non-zero values can generate a lot of hits! Start with 1 and see what you think before cranking it way up.
+*  Common record tie frequency control: 
+   *   You might be able to tie a record. Some records are more likely to be tied (ie. it's a game-level maximum) and as a result, those records could trigger very frequently. However, EDAstro's data includes the # of objects known to have this maximum value -- so if there's more than X objects tied for this record, it's not really interesting, so we don't mention it.
+   *   Values can range from 1,000 .. 100,000. Lower values means less noise -- and you are only told about rarer, more interesting ties.
+*  EDAstro provides a standard "everything" galactic records file AND a proc-gen only records file (Thanks to Cmdr Ovidius for creating the proc-gen file for this plugin!). The proc-gen only file does not contain hand-placed objects -- many of which hold unbreakable records. This makes finding records a fairer game. These record files are updated at most once per week at startup. There are 3 options for how the plugin handles records:
+   *  Ignore proc-gen: Hardcore mode! Only look for new galactic records including un-beatable hand-placed objects.
+   *  Only use proc-gen records: So compare proc-gen bodies to proc-gen records. But if you visit a hand-place galactic record, mention it.
+   *  Use both: Proc-gen objects will be compared against both sets of records. Non-proc-gen objects will be compared against only Galactic records.
+*  First Discovered objects only: If it's already discovered? Who care about it! Only check records for stuff you found first!
+*  Enable tracking personal bests, etc.: If you only want to compare against galactic records, leave this off. But you're missing out on most of the fun.
+*  Notify [X]: Select what notifications you want to receive.
+   *  Note: Region Codex entries and Tallies can get noisy, so these default to off. However, see the next setting...
+*  Silently notify: If notifications are disabled for anything above, this will silently notify to anything listening.
+   *  Note: This will require a new release of Herald to correctly respect these notification settings.
+   *  Note: Once you have an updated version of Herald, the only thing that will see these notifications is my Aggregator plugin.
+*  Enable [X]: Select what records, and personal bests you want to track.
+
+# Records
+The initial release of the plugin watches records for the following variables/attributes and body classes (as applicable):
+
+Planets:
+
+*   Planet Mass
+*   Planet Radius
+*   Surface Gravity
+*   Surface Pressure
+*   Odyssey bio count
+
+Planets and Stars:
+
+*   Orbital Eccentricity (where applicable)
+*   Orbital Period
+*   Ring Density
+*   Ring Mass
+*   Ring Outer Radius
+*   Ring Width
+*   Rotational Period
+*   Surface Temperature
+
+Stars:
+
+*   Star Mass
+*   Star Radius
+
+Regions:
+
+*   Codex confirmations per category
+*   Regions visited tally
+
+Systems:
+
+*   Max bodies count
+*   Odyssey bio count
+*   Undiscovered tally
+
+Got suggestions for something else? File an issue to suggest it.
+
+# Changelog
+
+## Release notes: 0.23.165.2200-beta
+
+Bugfixes to address errors thrown by older Journal entries (see https://github.com/fredjk-gh/ObservatoryPlugins/issues/2).
+If you were affected by these errors, you will want to perform a read-all to ensure the scans that previously errored out are processed.
+
+## Release notes: 0.23.62.319-beta
+
+By request: Added an option to disable personal best tracking. After enabling the setting, run a read-all.
+
+And a bug-fix to the visited galactic regions record.
+
+## Release notes: 0.23.59.549-beta
+
+Major update/overhaul. Be sure to check settings to enable new records, fetch new record files from edastro.com and finally do a read-all after installing this update!
+
+New features:
+*   Allows comparison against proc-gen only systems (because many hand-placed systems have records that can never be beaten).
+    This feature is backed by a new ProcGen-only records file provided specifically for this feature by EDAstro.com (thanks Orvidius!).
+    On first launch, this new file will be automatically fetched.  If you've used the plugin before, you'll need to manually enable it.
+*   Extending the above, there is also a new option to only compare your first discoveries against either personal bests or galactic records (either variant).
+    If you're interested, enable this in settings.
+*   On launch, displays a few rows with stats/data about the records being tracked.
+*   Personal bests: For each galactic (or proc gen) record, it now also tracks the best you have seen in your travels. There are also
+    a few new personal best only records as a result. See below.
+*   The output has been updated and the units column split out from the value for better analysis outside of Observatory Core.
+    In the next release of Observatory Core, there will be a new Tab Separated value export that will make such analysis even easier.
+
+New records:
+*   Rotational period [stars, planets]
+*   Ring records (by ring type): Outer radius, Width, mass and density.
+*   [Personal best] System Body Count
+*   [Personal best] Odyssey bio count (either system total or body total)
+*   [Personal best] Counter of regions visited
+*   [Personal best] Counter of newly confirmed codex entries per category per region
+    *   This one is noisy and defaults to off for now. I may make this not per-region in the future. Your feedback welcomed.
+
+Of course, with an update this size, there are several bugfixes and tweaks included.
+
+## Release notes: 0.23.46.717-beta
+
+Fix number parsing errors in locales which use ',' for decimal separator.
+
+The galactic records is written using US formatting, notably, using a period for decimal separator, not a comma. Attempting to import these values using a locale which uses a comma as decimal separator (ie. de or ru) causes lots of errors to be written to the crash log on startup.
+
+This change forces US locale when parsing the galactic records file.
+
+## Release notes: 0.23.46.610-beta
+
+Added a "First Discoveries only" option which shows only first discovered entries plus visited known record holders.
+
+Also added some error handling better deal with parsing errors (likely due to locale) that I need to better understand. This *should* prevent start-up crashes.
+
+Plus a bunch of refactoring and internal improvements.
+
+## Release notes: 0.23.44.439-beta - February 13, 2023
+
+Initial release.
+
+This plugin monitors your discoveries to see if your discovery is near, tied with or better than a known record. Record data is sourced from edastro.com and updated ~weekly. Note that the plugin suggests "potential new record" because there are plenty of reasons why it's not guaranteed to be, including rounding and/or data errors, other data that has turned in since the last time the galactic records were updated -- this does NOT guarantee you an ESDM record badge. But I wish you good luck, none-the-less.
+
