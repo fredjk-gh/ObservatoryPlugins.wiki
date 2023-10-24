@@ -1,0 +1,59 @@
+# Welcome!
+
+Thanks for your interest in these plugins.
+
+These plugins are intended for use with [Xjph/ObservatoryCore](https://github.com/Xjph/ObservatoryCore), a helper app for the video game [Elite Dangerous](https://www.elitedangerous.com/). You may also be interested in Matt G's [suite of plugins](https://edjp.colacube.net/observatory).
+
+# The plugins
+
+The sections below give a brief summary of each plugin. Take a look at each plugin's details page for more detail, tips, troubleshooting and changelog. If you have ideas for any plugin, please file an issue.
+
+## Aggregator
+
+*  Status: Unreleased
+*  Download latest: (none)
+
+The Aggregator plugin is a notification log -- collecting notifications from all other plugins into one place to reduce the number of times you need to switch between plugins. This plugin is un-released because it's full functionality depends on as-yet unreleased features in Observatory Core.
+
+## Fleet Commander
+
+*  Status: Beta
+*  Download latest: [ObservatoryFleetCommander.0.22.348.0241-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryFleetCommander.0.22.348.0241-beta.eop) (Dec 13, 2022; Changelog)
+
+This simple plugin is an assistant for Carrier owners. Features:
+
+*  Tracks carrier tritium levels
+*  Tracks jump cooldowns and notifies you when you can schedule a new jump
+
+## Helm
+
+*  Status: Unreleased
+*  Download latest: (none)
+
+Provides a few insights about your flight environment:
+
+*  Provides low fuel warnings - in addition to pointing out scoopable stars in system.
+   *  It has a specific mode for neutron jumping: it calls out close by secondary stars to refuel from (at a configurable maximum distance).
+*  Provides a heads-up about high gravity if you're approaching a body to land on it.
+*  Provides some other miscellanous per-session stats.
+
+This is un-released yet as it pairs nicely with Aggregator and could use a few more features. Furthermore, it benefits from as-yet unreleased features in Observatory Core.
+
+## Prospector
+
+*  Status: Beta
+*  Download latest: [ObservatoryProspectorBasic.0.22.348.0223-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryProspectorBasic.0.22.348.0223-beta.eop) (Dec. 13, 2022; Changelog)
+
+Prospector: This is an end-to-end miner's assistant. You tell it what you're interested in mining and it does a lot of the rest. Say, you're mining Tritium, it will call out Icy rings when you FSS a body. When you DSS a ring, it will tell you if any hotspots of interest are found (which you normally have to look nav panel or point your ship at every spot to see). When it comes to mining, when you launch a prospector, it will tell you either nothing of interest is found or tell you it's a good rock (based on a % threshold for laser mining or cores of interest - unfortunately, the game provides no data for surface and sub-surface deposits yet). And it also provides a static display of the content of your cargo hold (limpets vs. paydirt). Plus stats, because everyone loves those, right?
+
+## Stat Scanner
+
+*  Status: Beta
+*  Download latest: [ObservatoryStatScanner-0.23.165.2200-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.23.165.2200-beta/ObservatoryStatScanner-0.23.165.2200-beta.eop) (June 14, 2023; Changelog)
+
+
+Stat Scanner is your own personal record book of personal bests but can also compares your discoveries against one of two sets of galactic records provided by edastro.com:
+*  Proc-Gen only galactic records -- no hand-placed objects are included as many of those have unbeatable records
+*  All galactic records -- includes hand-placed objects.
+
+In addition to many of the biggest, smallest, fastest and slowest objects you've found, you can also track the number of undiscovered systems you have visited, how many regions you've visited, track codex discoveries by region and category, track how many Odyssey bios you've found in a single system or single body, and more. And more tthings are being added all the time.
