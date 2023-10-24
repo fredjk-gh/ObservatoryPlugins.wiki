@@ -1,5 +1,3 @@
-# Home
-
 Thanks for your interest in these plugins.
 
 These plugins are intended for use with [Xjph/ObservatoryCore](https://github.com/Xjph/ObservatoryCore), a helper app for the video game [Elite Dangerous](https://www.elitedangerous.com/). You may also be interested in Matt G's [suite of plugins](https://edjp.colacube.net/observatory).
