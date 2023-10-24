@@ -2,11 +2,9 @@ Thanks for your interest in these plugins.
 
 These plugins are intended for use with [Xjph/ObservatoryCore](https://github.com/Xjph/ObservatoryCore), a helper app for the video game [Elite Dangerous](https://www.elitedangerous.com/). You may also be interested in Matt G's [suite of plugins](https://edjp.colacube.net/observatory).
 
-# The plugins
-
 The sections below give a brief summary of each plugin. Take a look at each plugin's details page for more detail, tips, troubleshooting and changelog. If you have ideas for any plugin, please file an issue.
 
-## Aggregator
+# Aggregator
 
 *  Status: Unreleased
 *  Download latest: (none)
@@ -14,7 +12,7 @@ The sections below give a brief summary of each plugin. Take a look at each plug
 
 The Aggregator plugin is a notification log -- collecting notifications from all other plugins into one place to reduce the number of times you need to switch between plugins. This plugin is un-released because it's full functionality depends on as-yet unreleased features in Observatory Core.
 
-## Fleet Commander
+# Fleet Commander
 
 *  Status: Beta
 *  Download latest: [ObservatoryFleetCommander.0.22.348.0241-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryFleetCommander.0.22.348.0241-beta.eop) (Dec 13, 2022; Changelog)
@@ -25,7 +23,7 @@ This simple plugin is an assistant for Carrier owners. Features:
 *  Tracks carrier tritium levels
 *  Tracks jump cooldowns and notifies you when you can schedule a new jump
 
-## Helm
+# Helm
 
 *  Status: Unreleased
 *  Download latest: (none)
@@ -40,7 +38,7 @@ Provides a few insights about your flight environment:
 
 This is un-released yet as it pairs nicely with Aggregator and could use a few more features. Furthermore, it benefits from as-yet unreleased features in Observatory Core.
 
-## Prospector
+# Prospector
 
 *  Status: Beta
 *  Download latest: [ObservatoryProspectorBasic.0.22.348.0223-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryProspectorBasic.0.22.348.0223-beta.eop) (Dec. 13, 2022; Changelog)
@@ -53,7 +51,7 @@ This is an end-to-end miner's assistant. You tell it what you're interested in m
 *  When you launch a prospector, it will tell you either there's nothing of interest or tell you it's a good rock (based on a configurable threshold for laser mining or if a core of interest is found).
 *  It also provides a static display of the content of your cargo hold (limpets vs. paydirt).
 
-## Stat Scanner
+# Stat Scanner
 
 *  Status: Beta
 *  Download latest: [ObservatoryStatScanner-0.23.165.2200-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.23.165.2200-beta/ObservatoryStatScanner-0.23.165.2200-beta.eop) (June 14, 2023; Changelog)
