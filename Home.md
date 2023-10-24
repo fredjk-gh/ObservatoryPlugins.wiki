@@ -35,7 +35,7 @@ Provides a few insights about your flight environment:
 *  Provides low fuel warnings - in addition to pointing out scoopable stars in system.
    *  It has a specific mode for neutron jumping: it calls out close by secondary stars to refuel from (at a configurable maximum distance).
 *  Provides a heads-up about high gravity if you're approaching a body to land on it.
-*  Provides some other miscellanous per-session stats.
+*  Provides some other miscellaneous per-session stats.
 
 This is un-released yet as it pairs nicely with Aggregator and could use a few more features. Furthermore, it benefits from as-yet unreleased features in Observatory Core.
 
@@ -56,4 +56,4 @@ Stat Scanner is your own personal record book of personal bests but can also com
 *  Proc-Gen only galactic records -- no hand-placed objects are included as many of those have unbeatable records
 *  All galactic records -- includes hand-placed objects.
 
-In addition to many of the biggest, smallest, fastest and slowest objects you've found, you can also track the number of undiscovered systems you have visited, how many regions you've visited, track codex discoveries by region and category, track how many Odyssey bios you've found in a single system or single body, and more. And more tthings are being added all the time.
+In addition to many of the biggest, smallest, fastest and slowest objects you've found, you can also track the number of undiscovered systems you have visited, how many regions you've visited, track codex discoveries by region and category, track how many Odyssey bios you've found in a single system or single body, and more. And more things are being added all the time.
