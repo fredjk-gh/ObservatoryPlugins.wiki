@@ -1,0 +1,33 @@
+This simple plugin is an assistant for Carrier owners. Features:
+
+*  Tracks carrier tritium levels
+*  Tracks jump cooldowns and notifies you when you can schedule a new jump
+
+# Tips
+
+* You need to interact with the carrier in some way (docking, opening carrier management, etc) for things to trigger.
+* As long as you don't restart Observatory Core, it will tell you when the jump cooldown has ended even with the game client closed.
+
+# A bit of History
+
+This has been a challenging plugin to write/maintain because FDev seems to break things regularly. I started implementing the plugin just before Update 9 dropped in Dec. 2021. Things were looking good, but then...
+
+As of Odyssey Update 9 (Dec. 2021), the game stopped writing `CarrierJump` events to the journal file entirely (see https://issues.frontierstore.net/issue-detail/46996), resulting in degraded functionality (no jump cooldown timer) when jumping your carrier while not docked on it.
+
+As of Odyssey Update 11 (Mar. 2022), the game stopped writing `StationName`/`StationType` properties to location events, further complicating matters. Implement more workarounds.
+
+As of Odyssey Update 14 (May 2023), the game finally writing CarrierJump events again (although still not when docked). At some point, I noticed that the `RequestCarrierJump` event includes a time for the scheduled jump. Turns out using this is far more reliable than using the actual jump events to start the timer.
+
+# Changelog
+
+## Release notes: 0.22.348.0241-beta - Dec 13, 2022
+
+Update to .net 6.0 to support latest version of Observatory Core.
+
+## Release notes: 0.0.92.1935-beta - April 2, 2022
+
+Update 11 broke Fleet Commander which relied on `StationName`/`StationType` properties in Location events. This fixes it.
+
+## Release notes: 0.0.30.1958-beta - January 30, 2022
+
+Initial beta release.
