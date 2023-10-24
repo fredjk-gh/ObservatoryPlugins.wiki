@@ -29,7 +29,7 @@ This simple plugin is an assistant for Carrier owners. Features:
 
 *  Status: Unreleased
 *  Download latest: (none)
-*  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Helm]
+*  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Helm)
 
 Provides a few insights about your flight environment:
 
