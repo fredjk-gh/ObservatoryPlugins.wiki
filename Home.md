@@ -6,10 +6,22 @@ The sections below give a brief summary of each plugin. Take a look at each plug
 
 # Installation
 
-The download is an `.eop` file.
+Each download is an `.eop` file.
 
 *  If you installed Observatory Core via the installer, just close Observatory Core and double click the `.eop` file. Observatory Core will launch, and unpack the plugin (and any dependencies) for you. If you have more than one plugin to install, close Observatory Core and repeat.
 *  If you installed Observatory Core via a `.zip` package, simply copy the `.eop` file(s) into the `.\plugins` sub-folder of your installation location and re-launch Observatory Core.
+
+# Auto Updater
+
+This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.
+
+After installation, be sure to enable the plugin and configure any other options you wish.
+
+NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta options" option.
+
+*  Status: Released
+*  Download latest: [ObservatoryPluginAutoUpdater-v0.24.003.0711.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.24.003.0711/ObservatoryPluginAutoUpdater-v0.24.003.0711.eop) (Jan 3, 2024)
+*  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-AutoUpdater)
 
 # Aggregator
 
@@ -22,7 +34,7 @@ The Aggregator plugin is a notification log -- collecting notifications from all
 # Fleet Commander
 
 *  Status: Beta
-*  Download latest: [ObservatoryFleetCommander.0.22.348.0241-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryFleetCommander.0.22.348.0241-beta.eop) (Dec 13, 2022; Changelog)
+*  Download latest: [ObservatoryFleetCommander.0.22.348.0241-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryFleetCommander.0.22.348.0241-beta.eop) (Dec 13, 2022)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Fleet-Commander)
 
 This simple plugin is an assistant for Carrier owners. Features:
@@ -48,7 +60,7 @@ This is un-released yet as it pairs nicely with Aggregator and could use a few m
 # Prospector
 
 *  Status: Beta
-*  Download latest: [ObservatoryProspectorBasic.0.22.348.0223-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryProspectorBasic.0.22.348.0223-beta.eop) (Dec. 13, 2022; Changelog)
+*  Download latest: [ObservatoryProspectorBasic.0.22.348.0223-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.22.348.0241-beta/ObservatoryProspectorBasic.0.22.348.0223-beta.eop) (Dec. 13, 2022)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Prospector)
 
 This is an end-to-end miner's assistant. You tell it what you're interested in mining and it does a lot of the rest. For example:
@@ -61,7 +73,7 @@ This is an end-to-end miner's assistant. You tell it what you're interested in m
 # Stat Scanner
 
 *  Status: Beta
-*  Download latest: [ObservatoryStatScanner-0.23.165.2200-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.23.165.2200-beta/ObservatoryStatScanner-0.23.165.2200-beta.eop) (June 14, 2023; Changelog)
+*  Download latest: [ObservatoryStatScanner-0.23.165.2200-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/0.23.165.2200-beta/ObservatoryStatScanner-0.23.165.2200-beta.eop) (June 14, 2023)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Stat-Scanner)
 
 Stat Scanner is your own personal record book of personal bests but can also compares your discoveries against one of two sets of galactic records provided by edastro.com:
