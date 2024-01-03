@@ -2,7 +2,7 @@ This plugin keeps all plugins listed here (including itself) up-to-date after in
 
 After installation, be sure to enable the plugin and configure any other options you wish.
 
-NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta options" option.
+NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enable the "Use beta options" option.
 
 # Changelog
 
