@@ -11,7 +11,7 @@ Each download is an `.eop` file.
 *  If you installed Observatory Core via the installer, just close Observatory Core and double click the `.eop` file. Observatory Core will launch, and unpack the plugin (and any dependencies) for you. If you have more than one plugin to install, close Observatory Core and repeat.
 *  If you installed Observatory Core via a `.zip` package, simply copy the `.eop` file(s) into the `.\plugins` sub-folder of your installation location and re-launch Observatory Core.
 
-# Auto Updater
+# AutoUpdater
 
 This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.
 
