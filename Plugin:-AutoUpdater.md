@@ -1,4 +1,4 @@
-This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.
+This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after [Xjph/ObservatoryCore](https://github.com/Xjph/ObservatoryCore) is restarted.
 
 After installation, be sure to enable the plugin and configure any other options you wish.
 
@@ -8,4 +8,4 @@ NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need 
 
 # Release notes: v0.24.003.0711 - January 3, 2024
 
-Initial release! I wanted to get this out before the next major update of Xjph/ObservatoryCore was released to ensure a smooth update process for everyone as I continue refining these plugin to get them out of beta and/or taking advantage of new capabilities supported by Xjph/ObservatoryCore.
+Initial release! I wanted to get this out before the next major update of [Xjph/ObservatoryCore](https://github.com/Xjph/ObservatoryCore) was released to ensure a smooth update process for everyone as I continue refining these plugin to get them out of beta and/or taking advantage of new capabilities supported by ObservatoryCore.
