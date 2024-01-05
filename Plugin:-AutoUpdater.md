@@ -6,6 +6,10 @@ NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enab
 
 # Changelog
 
+# Release notes: v0.24.005.1933 - January 5, 2024
+
+Automatic updates can now be blocked based on the version of Core being used. This will be needed for many plugins once the next Core update lands as there will be new features in the framework which won't be available in older versions. Closed a gap in logic that could prevent an update to the latest production version when beta versions are also enabled.
+
 # Release notes: v0.24.003.0711 - January 3, 2024
 
 Initial release! I wanted to get this out before the next major update of [Xjph/ObservatoryCore](https://github.com/Xjph/ObservatoryCore) was released to ensure a smooth update process for everyone as I continue refining these plugin to get them out of beta and/or taking advantage of new capabilities supported by ObservatoryCore.
