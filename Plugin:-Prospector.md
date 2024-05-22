@@ -6,11 +6,21 @@ Prospector is a miner's must-have tool, assisting you through the entire prospec
 *  While mining, it will call out rocks which exceed the threshold (in settings) of material, or cores.
    *  Note that the game does not provide any information on surface and sub-surface deposits, so you still need to use the Contacts panel for that.
 *  Provides a handy overlay of what's in your cargo hold (including limpets!)
-*  Plus miscellaneous statistics.
+*  Plus miscellaneous session statistics.
+
+TODO/Wishlist:
+
+*  Notify if you are undocking in a ship with mining gear but without limpets in cargo!
 
 # Tips
 
+None yet.
+
 # Changelog
+
+## Release notes: 0.24.143.0120-beta - May 21, 2024
+
+* Minor updates, internal refactoring. Starting work on material prospecting, however nothing is really exposed/visible.
 
 ## Release notes: 0.22.348.0223-beta - December 13, 2022
 
