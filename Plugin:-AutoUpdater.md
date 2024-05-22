@@ -4,6 +4,10 @@ After installation, be sure to look at the plugin's options and adjust as you li
 
 NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta versions" option.
 
+# Tips
+
+* Right now, update is triggered when you click "Start Monitor" (so the UI is blank immediately after startup). You can explicitly trigger the check for updates to update the UI. I'm working on this.
+
 # Changelog
 
 ## Release notes: v0.24.143.0120 - May 21, 2024
