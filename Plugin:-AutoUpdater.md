@@ -1,10 +1,17 @@
-This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after [Xjph/ObservatoryCore](https://github.com/Xjph/ObservatoryCore) is restarted.
+This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.  You can also install other plugins using the new UI (Beta).
 
-After installation, be sure to enable the plugin and configure any other options you wish.
+After installation, be sure to look at the plugin's options and adjust as you like.
 
-NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enable the "Use beta options" option.
+NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta versions" option.
 
 # Changelog
+
+## Release notes: v0.24.143.0120 - May 21, 2024
+
+Adds a new UI:
+![image](https://github.com/fredjk-gh/ObservatoryPlugins/assets/54195004/8060eadc-d4e7-4bac-b00b-f27862c3718e)
+
+The new UI enables on-demand check for updates (rate-limited by caching to once every 2 hrs) and installation of new plugins.
 
 ## Release notes: v0.24.005.1933 - January 5, 2024
 
