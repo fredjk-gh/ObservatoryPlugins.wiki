@@ -1,11 +1,21 @@
-This simple plugin is an assistant for Carrier owners. Features:
+This plugin is an essential assistant for Carrier owners who regularly move their carriers. Features:
 
 *  Tracks carrier tritium levels
 *  Tracks jump cooldowns and notifies you when you can schedule a new jump (taking into account the actual jump time provided by the game).
+*  [Beta] Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
+*  [Beta] Supports multiple commanders with carriers.
+*  [Beta] Has a shiny UI which includes on-screen countdowns (jump and cooldown).
+
+![image](https://github.com/fredjk-gh/ObservatoryPlugins/assets/54195004/2db32b98-0042-4c9c-8aab-253254da24a1)
 
 # Tips
 
-* You need to interact with the carrier in some way (docking, opening carrier management, etc) for your carrier to be detected (looks for a CarrierStats event).
+* Perform a read-all after installing v0.24.143.0120-beta. The tips for previous versions are no longer relevant because known carriers are now cached and thus always known (for all commanders).
+* If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data is quite difficult.
+
+For previous versions:
+
+* You need to interact with the carrier in some way (docking, opening carrier management, etc) for your carrier to be detected (it looks for a CarrierStats event).
 * As long as you don't restart Observatory Core, it will tell you when the jump cooldown has ended even with the game client closed.
 
 # A bit of History
@@ -18,11 +28,22 @@ As of Odyssey Update 11 (Mar. 2022), the game stopped writing `StationName`/`Sta
 
 As of Odyssey Update 14 (May 2023), the game finally writing CarrierJump events again (although still not when docked). At some point, I noticed that the `RequestCarrierJump` event includes a time for the scheduled jump. Turns out using this is far more reliable than using the actual jump events to start the timer.
 
+While implementing Spansh route support, I discovered several other inconsistencies in journal content:
+
+* Tracking carrier position from Journals is hard: https://issues.frontierstore.net/issue-detail/63628
+* CarrierJump is missing carrier information when on-foot: https://issues.frontierstore.net/issue-detail/63633
+
 # Changelog
+
+## Release notes: 0.24.143.0120-beta - May 21, 2024
+
+Significant overhaul to support carriers of multiple commanders and supports many new features of Observatory Core v0.3.x. Sports a fancy new UI, Spansh Carrier routing integration which injects the next jump into the system clipboard after Cooldown expires.
+
+** Requires a "Read All" to be run after installation for proper functioning. **
 
 ## Release notes: 0.24.005.1441-beta - Jan 5, 2024
 
-Notable improvements to the cooldown timer so itworks even if the game client is closed after a jump is requested. The cooldown timer is far more reliable and accurate now.
+Notable improvements to the cooldown timer so it works even if the game client is closed after a jump is requested. The cooldown timer is far more reliable and accurate now.
 
 ## Release notes: 0.22.348.0241-beta - Dec 13, 2022
 
