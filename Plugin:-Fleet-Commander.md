@@ -39,7 +39,7 @@ While implementing Spansh route support, I discovered several other inconsistenc
 
 Significant overhaul to support carriers of multiple commanders and supports many new features of Observatory Core v0.3.x. Sports a fancy new UI, Spansh Carrier routing integration which injects the next jump into the system clipboard after Cooldown expires.
 
-** Requires a "Read All" to be run after installation for proper functioning. **
+**Requires a "Read All" to be run after installation to initialize data cache.**
 
 ## Release notes: 0.24.005.1441-beta - Jan 5, 2024
 
