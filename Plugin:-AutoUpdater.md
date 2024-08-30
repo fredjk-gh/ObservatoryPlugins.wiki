@@ -12,6 +12,8 @@ NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need 
 
 ## Release notes: v0.24.143.0120 - May 21, 2024
 
+**NOTE:** This release is broken due to a bug + later change to Observatory Core which exposed the bug. Please do not use this version!
+
 Adds a new UI:
 ![image](https://github.com/fredjk-gh/ObservatoryPlugins/assets/54195004/8060eadc-d4e7-4bac-b00b-f27862c3718e)
 
