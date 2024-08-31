@@ -2,13 +2,21 @@ This plugin keeps all plugins listed here (including itself) up-to-date after in
 
 After installation, be sure to look at the plugin's options and adjust as you like.
 
-NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta versions" option.
+NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enable the "Use beta versions" option.
 
 # Tips
 
 * Right now, update is triggered when you click "Start Monitor" (so the UI is blank immediately after startup). You can explicitly trigger the check for updates to update the UI. I'm working on this.
 
 # Changelog
+
+## Release notes: v0.24.244.0345 - August 31, 2024
+
+UI overhauled to use a DataGridView, which is far cleaner and more performant. Also addressed few critical bugs (namely that this will work in the upcoming UI Overhaul release of ObsCore) and things are much generally much easier, clearer to use.
+
+![Screenshot 2024-08-31 001336](https://github.com/user-attachments/assets/48ced85d-fdb4-4829-90f2-a5f2d95be9b1)
+
+Known issue: If AutoUpdater is not the pre-selected tab at start-up, the buttons in Action may be missing the label (they just don't get rendered). The buttons will function correctly. To fix the display issue, you can click "Check for Updates" button and things will be corrected.
 
 ## Release notes: v0.24.143.0120 - May 21, 2024
 
