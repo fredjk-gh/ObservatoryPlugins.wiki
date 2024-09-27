@@ -1,18 +1,21 @@
 The Aggregator plugin is a notification log -- collecting notifications from all other plugins into one place to reduce the number of times you need to switch between plugins. When supported, Aggregator can display extended information not visible in the source plugin or other modes of notification (ie. popup, voice).
 
-As of August 31, 2024, I'm working on an UI overhaul which will use a DataGridView (vs. a basic ListView) to display data. Here's a sneak peek:
+Features of the v1.0.0 release:
 
-![image](https://github.com/user-attachments/assets/7a0abf92-dea4-4ffe-862d-5748d7f419fa)
+![Screenshot 2024-09-26 225704](https://github.com/user-attachments/assets/42b6d968-ae05-45bf-bc18-1f1444538412)
 
-The ✅ column is an interest tracking feature. Click the 🔍 to mark something as interested and it becomes an empty checkbox. When you've visited the body, click the empty checkbox to make it a checked checkbox -- so you don't forget to visit anything as you explore.
+* A DataGridView-based UI grouped by body with a summary row showing key values for each body. Notifications associated with each body grouped below. Body summaries with no associated notifications can be hidden (default). Hover over the icons in the system and body summary rows to see an explanation of what they mean. (There's also a guide below in the Tips section.)
+* The font size is scalable (larger or smaller relative to the app default application font size).
+* Provides an "interest tracking" column -- details below.
+* A "jump to plugin" feature -- Click on the plugin name in the "Sender" column to focus the plugin which generated the notification.
+* Supports multiple commanders.
 
-The Sender column has buttons for non-empty values. Clicking on the name of another plugin will send you to that plugin.
-
-Coming soon!
+The ✅ or "Interest Tracking" column allows you to mark notifications with intent to visit. Click the 🔍 icon to mark something as interesting and it becomes an empty checkbox. When you've visited the body, click the empty checkbox to check it off. If you map the body or land on it, it will automatically be checked off for you.
 
 # Tips
 
-*  Older versions of plugins will have differing levels of content/support until they are updated. Plugins need to be updated to support these new Observatory Core features (ie. setting additional fields on the notification that they send).
+*  The documentation link in the About box isn't created yet.
+*  Older versions of plugins will not support all available features (for example grouping with other notifications for the same body or the jump-to-plugin feature). For the best experience, keep your plugins up-to-date!
 *  Several icons are used. Here's what they mean:
     *  System-level:
         *  🆕: System is undiscovered.
@@ -25,12 +28,16 @@ Coming soon!
         *  🌏: Body is an earthlike
         *  🌑: Body is some other planet type (MR, HMC, RB, IB, WW, AW)
         *  💰: Body is high value (ELW, WW, AW or Terraformable)
-        *  🌐: Body has been mapped
+        *  🌐: Body has been mapped by the current commander
         *  🛬: Body is landable
         *  🧬: Body has biological signals (includes count)
         *  🌋: Body has geological signals (includes count)
 
 # Changelog
+
+## Release notes: v1.0.0.27102 - September 26, 2024
+
+Initial stable release with full support for the new UI features of Observatory Core 1.0!
 
 ## Release notes: v0.24.143.0119-beta - May 21, 2024
 
