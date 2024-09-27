@@ -6,9 +6,15 @@ NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enab
 
 # Tips
 
-* Right now, update is triggered when you click "Start Monitor" (so the UI is blank immediately after startup). You can explicitly trigger the check for updates to update the UI. I'm working on this.
+*  v1.0.0.27102:
+    *  If there are no action buttons shown and you think there should be, click "Check for Updates" to refresh the UI.
+    *  The documentation link in the About box isn't created yet.
 
 # Changelog
+
+## Release notes: v1.0.0.27102 - September 26, 2024
+
+Version 1.0. Bugfixes and adds support for the new "About" feature in Core v1.0.4.
 
 ## Release notes: v0.24.244.0345 - August 31, 2024
 
