@@ -12,28 +12,29 @@ Each download is an `.eop` file.
 *  If you installed Observatory Core via a `.zip` package, simply copy the `.eop` file(s) into the `.\plugins` sub-folder of your installation location.
 *  With the latest beta version of AutoUpdater (requires the test version of Observatory Core 0.3), you can simply install AutoUpdater and use it to install other plugins.
 
-After copying in .eop file(s) or installing any plugin(s), always close and re-launch Observatory Core.
+After copying in .eop file(s) or installing any plugin(s), always close and re-launch Observatory Core and check each newly installed plugin for further guidance (ie. for setup or read-all).
 
 # AutoUpdater
 
-This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.
+This plugin allows you to install other plugins and keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.
 
-After installation, be sure to look at the plugin's options and adjust as you like.
+After installation, be sure to look at the each plugin's options and adjust as you like and see if any further actions are required (ie. read-all).
 
 NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta versions" option.
 
 *  Status: Released + Beta
-*  Download latest stable (Observatory Core <= 0.2.x): [ObservatoryPluginAutoUpdater-v0.24.005.1933.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v0.24.005.1933/ObservatoryPluginAutoUpdater-v0.24.005.1933.eop) (Jan 5, 2024)
-*  Download Beta (requires Observatory Core >= 0.3.x): [ObservatoryPluginAutoUpdater-v0.24.244.0345.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v0.24.244.0345/ObservatoryPluginAutoUpdater-v0.24.244.0345.eop)
+*  Download latest stable (requires Observatory Core >= 1.0.4): [ObservatoryPluginAutoUpdater-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryPluginAutoUpdater-v1.0.0.27102.eop) (Sep 26, 2024)
+*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryPluginAutoUpdater-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryPluginAutoUpdater-v1.0.0.27102.eop) (Sep 26, 2024)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-AutoUpdater)
 
-# Aggregator (New as of 2024/5/21)
+# Aggregator (Released as of 2024/9/26)
 
-*  Status: Beta
-*  Download Beta (requires Observatory Core >= 0.3.x): [ObservatoryAggregator-v0.24.143.0119-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v0.24.143.0120-beta/ObservatoryAggregator-v0.24.143.0119-beta.eop) (May 21, 2024)
+*  Status: Released + Beta
+*  Download latest stable (Requires Observatory Core >= 1.0.4): [ObservatoryAggregator-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryAggregator-v1.0.0.27102.eop) (Sept 26, 2024)
+*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryAggregator-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryAggregator-v1.0.0.27102.eop) (Sept 26, 2024)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Aggregator)
 
-# Archivist (New as of 2024/5/21)
+# Archivist (Beta as of 2024/5/21)
 
 *  Status: Beta
 *  Download Beta (requires Observatory Core >= 0.3.x): [ObservatoryArchivist-v0.24.143.0120-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v0.24.143.0120-beta/ObservatoryArchivist-v0.24.143.0120-beta.eop) (May 21, 2024)
@@ -46,7 +47,7 @@ NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need 
 *  Download Beta (requires Observatory Core >= 0.3.x): [ObservatoryFleetCommander-v0.24.143.0120-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v0.24.143.0120-beta/ObservatoryFleetCommander-v0.24.143.0120-beta.eop) (May 21, 2024)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Fleet-Commander)
 
-# Helm (New as of 2024/5/21)
+# Helm (Beta as of 2024/5/21)
 
 *  Status: Beta
 *  Download Beta (requires Observatory Core >= 0.3.x): [ObservatoryHelm-v0.24.143.0120-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v0.24.143.0120-beta/ObservatoryHelm-v0.24.143.0120-beta.eop) (May 21, 2024)
