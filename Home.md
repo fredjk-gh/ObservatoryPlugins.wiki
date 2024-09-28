@@ -23,15 +23,15 @@ After installation, be sure to look at the each plugin's options and adjust as y
 NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta versions" option.
 
 *  Status: Released + Beta
-*  Download latest stable (requires Observatory Core >= 1.0.4): [ObservatoryPluginAutoUpdater-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryPluginAutoUpdater-v1.0.0.27102.eop) (Sep 26, 2024)
-*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryPluginAutoUpdater-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryPluginAutoUpdater-v1.0.0.27102.eop) (Sep 26, 2024)
+*  Download latest stable (requires Observatory Core >= 1.0.4): [ObservatoryPluginAutoUpdater-v1.0.1.27202.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.1.27202/ObservatoryPluginAutoUpdater-v1.0.1.27202.eop) (Sep 27, 2024)
+*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryPluginAutoUpdater-v1.0.1.27202.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.1.27202/ObservatoryPluginAutoUpdater-v1.0.1.27202.eop) (Sep 27, 2024)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-AutoUpdater)
 
 # Aggregator (Released as of 2024/9/26)
 
 *  Status: Released + Beta
-*  Download latest stable (Requires Observatory Core >= 1.0.4): [ObservatoryAggregator-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryAggregator-v1.0.0.27102.eop) (Sept 26, 2024)
-*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryAggregator-v1.0.0.27102.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.27102/ObservatoryAggregator-v1.0.0.27102.eop) (Sept 26, 2024)
+*  Download latest stable (Requires Observatory Core >= 1.0.4): [ObservatoryAggregator-v1.0.1.27202.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.1.27202/ObservatoryAggregator-v1.0.1.27202.eop) (Sept 27, 2024)
+*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryAggregator-v1.0.1.27202.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.1.27202/ObservatoryAggregator-v1.0.1.27202.eop) (Sept 27, 2024)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Aggregator)
 
 # Archivist (Beta as of 2024/5/21)
