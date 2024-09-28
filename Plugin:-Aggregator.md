@@ -35,6 +35,10 @@ The ✅ or "Interest Tracking" column allows you to mark notifications with inte
 
 # Changelog
 
+## Release notes: v1.0.1.27202 - September 27, 2024
+
+Re-issue with updated code-signing certificate.
+
 ## Release notes: v1.0.0.27102 - September 26, 2024
 
 Initial stable release with full support for the new UI features of Observatory Core 1.0!
