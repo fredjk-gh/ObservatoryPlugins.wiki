@@ -6,11 +6,15 @@ NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enab
 
 # Tips
 
-*  v1.0.0.27102:
+*  v1.0.0.27102+:
     *  If there are no action buttons shown and you think there should be, click "Check for Updates" to refresh the UI.
     *  The documentation link in the About box isn't created yet.
 
 # Changelog
+
+## Release notes: v1.0.1.27202 - September 27, 2024
+
+Re-issue with updated code-signing certificate.
 
 ## Release notes: v1.0.0.27102 - September 26, 2024
 
