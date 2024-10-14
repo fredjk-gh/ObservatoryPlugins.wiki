@@ -4,13 +4,13 @@ This plugin is an essential assistant for Carrier owners who regularly move thei
 *  Tracks jump cooldowns and notifies you when you can schedule a new jump (taking into account the actual jump time provided by the game).
 *  [Beta] Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
 *  [Beta] Supports multiple commanders with carriers.
-*  [Beta] Has a shiny UI which includes on-screen countdowns (jump and cooldown).
+*  [Beta] Has a shiny UI which includes on-screen countdowns (jump and cooldown) which can be popped out into a resizable window.
 
-![image](https://github.com/fredjk-gh/ObservatoryPlugins/assets/54195004/2db32b98-0042-4c9c-8aab-253254da24a1)
+![image](https://github.com/user-attachments/assets/b2dd9e3f-0087-485a-92ac-52732d664050)
 
 # Tips
 
-* Perform a read-all after installing v0.24.143.0120-beta. The tips for previous versions are no longer relevant because known carriers are now cached and thus always known (for all commanders).
+* Perform a read-all after installing v1.0.0. The tips for previous versions are no longer relevant because known carriers are now cached and thus always known (for all commanders). If you notice carrier balance is unknown, open the carrier admin UI in-game to fix. It should be cached over relaunches with v1.0.0+. This value can become out of date and can be updated by opening the carrier admin UI.
 * If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data is quite difficult.
 
 For previous versions:
@@ -34,6 +34,24 @@ While implementing Spansh route support, I discovered several other inconsistenc
 * CarrierJump is missing carrier information when on-foot: https://issues.frontierstore.net/issue-detail/63633
 
 # Changelog
+
+## Release notes: 1.0.0.28804-beta - Oct 14, 2024
+
+More tweaking of the UI and adding support for new Core features:
+
+* Add support for the new About view.
+* Implemented a pop-out timer window with scaling content.
+* Replaced some buttons with text (or emote) labels with icons. Supports theming (although some further improvements to come).
+* Signed with an updated code-signing cert (same one as latest Aggregator and AutoUpdater.)
+
+NOTE: The new countdown popout is not super well tested yet (I've only done one or two jumps since implementing it). This is primarily why this release is still marked beta. If it doesn't have glaring issues, it may be promoted to stable.
+
+Addresses a few issues (discovered or reported by the community):
+
+1.  Fixed: It's possible to get a negative fuel level -- which the progress bar used for indicating fuel level really doesn't like.
+2.  Fixed: edastro's API occasionally returns empty responses which are not valid JSON. Turns out parsing the response was not wrapped in a try/catch and when these responses are sent, caused problems. If an error occurs, the last response from edastro.com is captured in a file in the plugin's data folder. I have also improved the error that is logged in this case.
+3.  Fixes issue #3. If a commander already has a carrier, and we encounter a carrier with a different call-sign, we drop the former. (This happened when FDev re-rolled carriers.)
+4.  Fixed frequently missing display of Carrier Balance (now cached with carrier data).
 
 ## Release notes: 0.24.143.0120-beta - May 21, 2024
 
