@@ -10,11 +10,10 @@ Features of the v1.0.0 release:
 * A "jump to plugin" feature -- Click on the plugin name in the "Sender" column to focus the plugin which generated the notification.
 * Supports multiple commanders.
 
-The ✅ or "Interest Tracking" column allows you to mark notifications with intent to visit. Click the 🔍 icon to mark something as interesting and it becomes an empty checkbox. When you've visited the body, click the empty checkbox to check it off. If you map the body or land on it, it will automatically be checked off for you.
+The ✅ or "Interest Tracking" column allows you to mark notifications with intent to visit. Click the 🔍 icon to mark something as interesting and it becomes an empty checkbox. If enabled in settings (it is enabled by default), targeting the body (ie. during FSS) will also mark the body as interesting. When you've visited the body, click the empty checkbox to check it off. If you map the body or land on it, it will automatically be checked off for you. Right-click this column to clear/reset it to be not marked.
 
 # Tips
 
-*  The documentation link in the About box isn't created yet.
 *  Older versions of plugins will not support all available features (for example grouping with other notifications for the same body or the jump-to-plugin feature). For the best experience, keep your plugins up-to-date!
 *  Several icons are used. Here's what they mean:
     *  System-level:
@@ -34,6 +33,10 @@ The ✅ or "Interest Tracking" column allows you to mark notifications with inte
         *  🌋: Body has geological signals (includes count)
 
 # Changelog
+
+## Release notes: v1.0.2.30804 - November 3, 2024
+
+This update includes improved ship-tracking logic (persisted over application restarts), add auto-marking when body targeted option and functionality. Notifications for specific bodies with non-body titles but no extended details are shifted right one column to align nicely. Better handling of multi-line notifications and now sizes to fit available space (with line wrapping in some columns).
 
 ## Release notes: v1.0.1.27202 - September 27, 2024
 
