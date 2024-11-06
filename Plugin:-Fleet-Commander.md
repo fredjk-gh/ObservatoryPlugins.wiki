@@ -6,17 +6,12 @@ This plugin is an essential assistant for Carrier owners who regularly move thei
 *  [Beta] Supports multiple commanders with carriers.
 *  [Beta] Has a shiny UI which includes on-screen countdowns (jump and cooldown) which can be popped out into a resizable window.
 
-![image](https://github.com/user-attachments/assets/b2dd9e3f-0087-485a-92ac-52732d664050)
+![image](https://github.com/user-attachments/assets/c70f42c0-d2ec-4ea2-b743-e0f3fac3a0f9)
 
 # Tips
 
 * Perform a read-all after installing v1.0.0. The tips for previous versions are no longer relevant because known carriers are now cached and thus always known (for all commanders). If you notice carrier balance is unknown, open the carrier admin UI in-game to fix. It should be cached over relaunches with v1.0.0+. This value can become out of date and can be updated by opening the carrier admin UI.
 * If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data is quite difficult.
-
-For previous versions:
-
-* You need to interact with the carrier in some way (docking, opening carrier management, etc) for your carrier to be detected (it looks for a CarrierStats event).
-* As long as you don't restart Observatory Core, it will tell you when the jump cooldown has ended even with the game client closed.
 
 # A bit of History
 
@@ -34,6 +29,19 @@ While implementing Spansh route support, I discovered several other inconsistenc
 * CarrierJump is missing carrier information when on-foot: https://issues.frontierstore.net/issue-detail/63633
 
 # Changelog
+
+## Release notes: 1.0.0.31101 - Nov 5, 2024
+
+First stable UI overhaul release. Since the previous beta, changes include:
+
+* Add capacity usage to display.
+* Add tool tips to fuel, capacity and balance to indicate values and/or last updated date. These values are updated when you open the carrier admin panel.
+* Fixed errors resulting from improperly formed json responses from edastro.com when estimating fuel usage, and from using a disposed object.
+* Fix cooldown display that wasn't showing due to loss of data after the jump completed. Ensure timer is cleared after cooldown ends.
+* Prevent creating multiple popout windows.
+* Fix (hidden) errors when closing the app with a popout open.
+
+NOTE: If you are upgrading from a 0.24.x.x version, please run a read-all to initialize cached data.
 
 ## Release notes: 1.0.0.28804-beta - Oct 14, 2024
 
