@@ -43,8 +43,8 @@ NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need 
 # Fleet Commander
 
 *  Status: Released + Beta
-*  Download latest stable (Observatory Core <= 0.2.x): [ObservatoryFleetCommander-v0.24.005.1441-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v0.24.005.1441-beta/ObservatoryFleetCommander-v0.24.005.1441-beta.eop) (Jan 5, 2024)
-*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryFleetCommander-v1.0.0.28804-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.28804-beta/ObservatoryFleetCommander-v1.0.0.28804-beta.eop) (Oct 14, 2024)
+*  Download latest stable (Observatory Core >= 1.0.4): [ObservatoryFleetCommander-v1.0.0.31101.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.31101/ObservatoryFleetCommander-v1.0.0.31101.eop) (Nov 5, 2024)
+*  Download Beta (requires Observatory Core >= 1.0.4): [ObservatoryFleetCommander-v1.0.0.31101.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.0.31101/ObservatoryFleetCommander-v1.0.0.31101.eop) (Nov 14, 2024)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Fleet-Commander)
 
 # Helm (Beta as of 2024/5/21)
