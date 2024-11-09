@@ -2,9 +2,9 @@ This plugin is an essential assistant for Carrier owners who regularly move thei
 
 *  Tracks carrier tritium levels
 *  Tracks jump cooldowns and notifies you when you can schedule a new jump (taking into account the actual jump time provided by the game).
-*  [Beta] Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
-*  [Beta] Supports multiple commanders with carriers.
-*  [Beta] Has a shiny UI which includes on-screen countdowns (jump and cooldown) which can be popped out into a resizable window.
+*  Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
+*  Supports multiple commanders with carriers.
+*  Has a shiny UI which includes on-screen countdowns (jump and cooldown) which can be popped out into a resizable window (which remembers its size and position).
 
 ![image](https://github.com/user-attachments/assets/c70f42c0-d2ec-4ea2-b743-e0f3fac3a0f9)
 
@@ -12,6 +12,7 @@ This plugin is an essential assistant for Carrier owners who regularly move thei
 
 * Perform a read-all after installing v1.0.0. The tips for previous versions are no longer relevant because known carriers are now cached and thus always known (for all commanders). If you notice carrier balance is unknown, open the carrier admin UI in-game to fix. It should be cached over relaunches with v1.0.0+. This value can become out of date and can be updated by opening the carrier admin UI.
 * If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data is quite difficult.
+* Many of the values in the display have tool-tips with additional useful details.
 
 # A bit of History
 
@@ -29,6 +30,18 @@ While implementing Spansh route support, I discovered several other inconsistenc
 * CarrierJump is missing carrier information when on-foot: https://issues.frontierstore.net/issue-detail/63633
 
 # Changelog
+
+## Release notes: 1.0.1.31406 - Nov. 9, 2024
+
+A few new visual tweaks: 
+* Include the count of jumps remaining as part of the tool-tip for the current position (when there's a route present). It's also included in the message when scheduling a jump.
+* The countdown timer pop-out window now remembers its size/position. If it gets lost off-screen somehow, click the reset button in settings.
+* When you right-click on jump in the route, the item under the pointer is also selected when displaying the context menu.
+
+Bonus:
+* Include a warning message if the carrier is projected to run out of funds soon (< 30d at max weekly upkeep).
+* Fixed a missing setting group label.
+* Add some error handling to the route plotting code.
 
 ## Release notes: 1.0.0.31101 - Nov 5, 2024
 
