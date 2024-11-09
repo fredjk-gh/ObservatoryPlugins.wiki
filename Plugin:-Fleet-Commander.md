@@ -33,12 +33,11 @@ While implementing Spansh route support, I discovered several other inconsistenc
 
 ## Release notes: 1.0.1.31406 - Nov. 9, 2024
 
-A few new visual tweaks: 
-* Include the count of jumps remaining as part of the tool-tip for the current position (when there's a route present). It's also included in the message when scheduling a jump.
+A few subtle visual tweaks and improvements:
+
+* Include the count of jumps remaining as part of the tool-tip for the current position (when there's a route present). It's also included in the message when scheduling a jump in a route.
 * The countdown timer pop-out window now remembers its size/position. If it gets lost off-screen somehow, click the reset button in settings.
 * When you right-click on jump in the route, the item under the pointer is also selected when displaying the context menu.
-
-Bonus:
 * Include a warning message if the carrier is projected to run out of funds soon (< 30d at max weekly upkeep).
 * Fixed a missing setting group label.
 * Add some error handling to the route plotting code.
