@@ -31,7 +31,13 @@ While implementing Spansh route support, I discovered several other inconsistenc
 
 # Changelog
 
-## Release notes: 1.0.1.31406 - Nov. 9, 2024
+## Release notes: 1.0.2.31703 - Nov 11, 2024
+
+Fix a UI-blocking bug due to the plugin getting stuck in polling for a result (due to a subtle change in Spansh response behavior). Thanks to @mcmuttons who reported this on the ObsCore discord.
+
+In the process also improved some error reporting, clean some inputs, etc.
+
+## Release notes: 1.0.1.31406 - Nov 9, 2024
 
 A few subtle visual tweaks and improvements:
 
