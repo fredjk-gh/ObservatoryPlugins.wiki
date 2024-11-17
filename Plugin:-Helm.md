@@ -1,4 +1,4 @@
-Provides a few about your flight environment plus some extra features.
+Provides information about your flight environment plus some extra features.
 
 *  Supports multiple commanders.
 *  Tracks the last plotted destination for each commander. When the game is loaded, injects the last plotted destination into the system clipboard (because sometimes the game forgets after switching commanders).
