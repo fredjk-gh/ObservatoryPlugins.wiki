@@ -8,7 +8,6 @@ NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enab
 
 *  v1.0.0.27102+:
     *  If there are no action buttons shown and you think there should be, click "Check for Updates" to refresh the UI.
-    *  The documentation link in the About box isn't created yet.
 
 # Changelog
 
