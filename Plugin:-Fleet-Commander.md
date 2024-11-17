@@ -1,18 +1,19 @@
 This plugin is an essential assistant for Carrier owners who regularly move their carriers. Features:
 
-*  Tracks carrier tritium levels
-*  Tracks jump cooldowns and notifies you when you can schedule a new jump (taking into account the actual jump time provided by the game).
-*  Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
-*  Supports multiple commanders with carriers.
-*  Has a shiny UI which includes on-screen countdowns (jump and cooldown) which can be popped out into a resizable window (which remembers its size and position).
+*   Tracks carrier tritium levels, used capacity and carrier balance. These displays have tool-tips with more detail.
+*   Tracks jump cooldowns and notifies you when you can schedule a new jump (taking into account the actual jump time provided by the game).
+*   Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
+*   Supports multiple commanders with carriers.
+*   Provides on-screen countdowns (for jump and cooldown) which can be popped out into a resizable window (which remembers its size and position).
+*   Is fully [themable](/usage/themes).
 
-![image](https://github.com/user-attachments/assets/c70f42c0-d2ec-4ea2-b743-e0f3fac3a0f9)
+![Screenshot 2024-11-16 220305](https://github.com/user-attachments/assets/a8b434b8-2137-4054-bb2c-ab967a1bd815)
 
 # Tips
 
-* Perform a read-all after installing v1.0.0. The tips for previous versions are no longer relevant because known carriers are now cached and thus always known (for all commanders). If you notice carrier balance is unknown, open the carrier admin UI in-game to fix. It should be cached over relaunches with v1.0.0+. This value can become out of date and can be updated by opening the carrier admin UI.
-* If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data is quite difficult.
-* Many of the values in the display have tool-tips with additional useful details.
+*   Perform a read-all after installing v1.x to discover known carriers. Known carriers are now cached and thus always known (for all commanders) once the read-all is complete.
+*   The carrier balance, used capacity and tritium levels can be refreshed by opening the carrier admin UI in-game. The tooltip for these fields indicate last time these values were refreshed.
+*   If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data is quite difficult.
 
 # A bit of History
 
