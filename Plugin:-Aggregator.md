@@ -4,13 +4,17 @@ Features of the v1.0.0 release:
 
 ![Screenshot 2024-09-26 225704](https://github.com/user-attachments/assets/42b6d968-ae05-45bf-bc18-1f1444538412)
 
-* A DataGridView-based UI grouped by body with a summary row showing key values for each body. Notifications associated with each body grouped below. Body summaries with no associated notifications can be hidden (default). Hover over the icons in the system and body summary rows to see an explanation of what they mean. (There's also a guide below in the Tips section.)
-* The font size is scalable (larger or smaller relative to the app default application font size).
-* Provides an "interest tracking" column -- details below.
-* A "jump to plugin" feature -- Click on the plugin name in the "Sender" column to focus the plugin which generated the notification.
-* Supports multiple commanders.
+*   A DataGridView-based UI grouped by body with a summary row showing key values for each body. Notifications associated with each body grouped below. Body summaries with no associated notifications can be hidden (default). Hover over the icons in the system and body summary rows to see an explanation of what they mean. (There's also a guide below in the Tips section.)
+*   The font size is scalable (larger or smaller relative to the app default application font size).
+*   Provides an "interest tracking" column -- details below.
+*   A "jump to plugin" feature -- Click on the plugin name in the "Sender" column to focus the plugin which generated the notification.
+*   Supports multiple commanders.
+*   Is themeable to a degree.
 
-The ✅ or "Interest Tracking" column allows you to mark notifications with intent to visit. Click the 🔍 icon to mark something as interesting and it becomes an empty checkbox. If enabled in settings (it is enabled by default), targeting the body (ie. during FSS) will also mark the body as interesting. When you've visited the body, click the empty checkbox to check it off. If you map the body or land on it, it will automatically be checked off for you. Right-click this column to clear/reset it to be not marked.
+The ✅ or "Interest Tracking" column allows you to mark notifications with intent to visit.
+*   While FSSing the system, target a body to mark it as interesting. Alternatively, you can manually click the 🔍 icon to mark something as interesting. When marked, the column displays an empty checkbox icon (denoting it as something to do).
+*   When you've either DSSed or landed on a marked body, the empty checkbox will automatically be checked (✅). Alternatively, click the empty checkbox to check it. Note that this marked completed state is not persisted.
+*   In any state, right-clicking the column will reset to the default state (🔍). Clicking on an already completed item will also cycle back to the initial state.
 
 # Tips
 
