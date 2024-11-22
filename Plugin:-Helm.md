@@ -15,6 +15,14 @@ None yet.
 
 # Changelog
 
-# Release Notes: v0.24.143.0120-beta - May 21, 2024
+## Release notes: v1.0.3.32704 - Nov 22, 2024
+
+Minimal functional change here. Waiting for for more time and attention for a re-write.
+
+* Support new features in ObsCore 1.0; notably About info.
+* Signed by latest signing certificate.
+* Updates for ObsCore 1.2 (in preview).
+
+## Release Notes: v0.24.143.0120-beta - May 21, 2024
 
 Initial release. Feedback welcomed!
