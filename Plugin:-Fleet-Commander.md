@@ -37,7 +37,7 @@ While implementing Spansh route support, I discovered several other inconsistenc
 Mostly minor changes, except for the first item:
 
 * Add support for plotting and handling multiple-destination routes.
-* Theming improvements (including themeable fuel gauge and title label).
+* Theming improvements (including themeable fuel gauge and title label and fixed theming of icon buttons).
 * Removed the settings cog button (redundant in Core 1.2).
 * Improve error handling around plotting routes to systems not known by Spansh (reported via discord).
 * Updates for ObsCore 1.2 (in preview).
