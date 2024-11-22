@@ -28,6 +28,16 @@ There's only 1 setting here at the moment and it's not currently functional. In 
 
 # Changelog
 
+## Release notes: v1.0.3.32704-beta - Nov 22, 2024
+
+* Avoid ingesting duplicate records by tracking when we are resending records.
+* De-duplicate new entries in the recent systems list.
+* Show the current commander above the recent systems list.
+* Fix incorrect lookup key which caused revisits to overwrite original visit.
+* Remove settings cog from UI.
+* Fix theming of icon buttons.
+* Updates for ObsCore 1.2 (in preview).
+
 ## Release notes: v1.0.0.30804-beta - November 3, 2024
 
 Some refinement and bug fixes, UI improvements including new icon-based buttons and tooltips and recent system list. This also detects a cancelled read-all and warns of incomplete data. Read all performance has also been improved significantly.
