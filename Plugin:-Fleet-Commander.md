@@ -32,9 +32,19 @@ While implementing Spansh route support, I discovered several other inconsistenc
 
 # Changelog
 
+## Release notes: 1.0.3.32704 - Nov 22, 2024
+
+Mostly minor changes, except for the first item:
+
+* Add support for plotting and handling multiple-destination routes.
+* Theming improvements (including themeable fuel gauge and title label).
+* Removed the settings cog button (redundant in Core 1.2).
+* Improve error handling around plotting routes to systems not known by Spansh (reported via discord).
+* Updates for ObsCore 1.2 (in preview).
+
 ## Release notes: 1.0.2.31703 - Nov 11, 2024
 
-Fix a UI-blocking bug due to the plugin getting stuck in polling for a result (due to a subtle change in Spansh response behavior). Thanks to @mcmuttons who reported this on the ObsCore discord.
+Fix a UI-blocking bug due to the plugin getting stuck in polling for a result (due to a subtle change in Spansh API behavior). Thanks to @mcmuttons who reported this on the ObsCore discord.
 
 In the process also improved some error reporting, clean some inputs, etc.
 
