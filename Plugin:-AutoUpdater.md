@@ -11,6 +11,12 @@ NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enab
 
 # Changelog
 
+## Release notes: v1.0.3.32704 - Nov 22, 2024
+
+* Documentation URL update.
+* Improve errorhandling around parsing version numbers from available versions config.
+* Updates for ObsCore 1.2 (in preview).
+
 ## Release notes: v1.0.1.27202 - September 27, 2024
 
 Re-issue with updated code-signing certificate.
