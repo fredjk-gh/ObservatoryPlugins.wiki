@@ -94,24 +94,33 @@ Got suggestions for something else? File an issue to suggest it.
 
 # Changelog
 
-## Release notes: 0.24.143.0120-beta
+## Release notes: v1.0.3.32704 - Nov 22, 2024
+
+* Now tracks date/time of when a record/personal best is set.
+* UI performance improvements, display string fixes, misc bugfixes.
+* Improve read-all performance.
+* Uses new signing cert.
+* Support for ObsCore 1.0 features; notably About info and BatchCancelled event..
+* Updates for ObsCore 1.2 (in preview).
+
+## Release notes: v0.24.143.0120-beta
 
 Stability improvements, bug fixes, implement notifications, utilize new Observatory Core features including settings page overhaul, and a slew of other refinements. Multi-commander aware.
 
 **Recommend running a "Read All" after updating.**
 
-## Release notes: 0.23.165.2200-beta
+## Release notes: v0.23.165.2200-beta
 
 Bugfixes to address errors thrown by older Journal entries (see https://github.com/fredjk-gh/ObservatoryPlugins/issues/2).
 If you were affected by these errors, you will want to perform a read-all to ensure the scans that previously errored out are processed.
 
-## Release notes: 0.23.62.319-beta
+## Release notes: v0.23.62.319-beta
 
 By request: Added an option to disable personal best tracking. After enabling the setting, run a read-all.
 
 And a bug-fix to the visited galactic regions record.
 
-## Release notes: 0.23.59.549-beta
+## Release notes: v0.23.59.549-beta
 
 Major update/overhaul. Be sure to check settings to enable new records, fetch new record files from edastro.com and finally do a read-all after installing this update!
 
@@ -138,7 +147,7 @@ New records:
 
 Of course, with an update this size, there are several bugfixes and tweaks included.
 
-## Release notes: 0.23.46.717-beta
+## Release notes: v0.23.46.717-beta
 
 Fix number parsing errors in locales which use ',' for decimal separator.
 
@@ -146,7 +155,7 @@ The galactic records is written using US formatting, notably, using a period for
 
 This change forces US locale when parsing the galactic records file.
 
-## Release notes: 0.23.46.610-beta
+## Release notes: v0.23.46.610-beta
 
 Added a "First Discoveries only" option which shows only first discovered entries plus visited known record holders.
 
@@ -154,7 +163,7 @@ Also added some error handling better deal with parsing errors (likely due to lo
 
 Plus a bunch of refactoring and internal improvements.
 
-## Release notes: 0.23.44.439-beta - February 13, 2023
+## Release notes: v0.23.44.439-beta - February 13, 2023
 
 Initial release.
 
