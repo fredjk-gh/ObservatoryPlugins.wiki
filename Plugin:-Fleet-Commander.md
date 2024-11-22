@@ -32,7 +32,7 @@ While implementing Spansh route support, I discovered several other inconsistenc
 
 # Changelog
 
-## Release notes: 1.0.3.32704 - Nov 22, 2024
+## Release notes: v1.0.3.32704 - Nov 22, 2024
 
 Mostly minor changes, except for the first item:
 
@@ -42,13 +42,13 @@ Mostly minor changes, except for the first item:
 * Improve error handling around plotting routes to systems not known by Spansh (reported via discord).
 * Updates for ObsCore 1.2 (in preview).
 
-## Release notes: 1.0.2.31703 - Nov 11, 2024
+## Release notes: v1.0.2.31703 - Nov 11, 2024
 
 Fix a UI-blocking bug due to the plugin getting stuck in polling for a result (due to a subtle change in Spansh API behavior). Thanks to @mcmuttons who reported this on the ObsCore discord.
 
 In the process also improved some error reporting, clean some inputs, etc.
 
-## Release notes: 1.0.1.31406 - Nov 9, 2024
+## Release notes: v1.0.1.31406 - Nov 9, 2024
 
 A few subtle visual tweaks and improvements:
 
@@ -59,7 +59,7 @@ A few subtle visual tweaks and improvements:
 * Fixed a missing setting group label.
 * Add some error handling to the route plotting code.
 
-## Release notes: 1.0.0.31101 - Nov 5, 2024
+## Release notes: v1.0.0.31101 - Nov 5, 2024
 
 First stable UI overhaul release. Since the previous beta, changes include:
 
@@ -72,7 +72,7 @@ First stable UI overhaul release. Since the previous beta, changes include:
 
 NOTE: If you are upgrading from a 0.24.x.x version, please run a read-all to initialize cached data.
 
-## Release notes: 1.0.0.28804-beta - Oct 14, 2024
+## Release notes: v1.0.0.28804-beta - Oct 14, 2024
 
 More tweaking of the UI and adding support for new Core features:
 
@@ -90,24 +90,24 @@ Addresses a few issues (discovered or reported by the community):
 3.  Fixes issue #3. If a commander already has a carrier, and we encounter a carrier with a different call-sign, we drop the former. (This happened when FDev re-rolled carriers.)
 4.  Fixed frequently missing display of Carrier Balance (now cached with carrier data).
 
-## Release notes: 0.24.143.0120-beta - May 21, 2024
+## Release notes: v0.24.143.0120-beta - May 21, 2024
 
 Significant overhaul to support carriers of multiple commanders and supports many new features of Observatory Core v0.3.x. Sports a fancy new UI, Spansh Carrier routing integration which injects the next jump into the system clipboard after Cooldown expires.
 
 **Requires a "Read All" to be run after installation to initialize data cache.**
 
-## Release notes: 0.24.005.1441-beta - Jan 5, 2024
+## Release notes: v0.24.005.1441-beta - Jan 5, 2024
 
 Notable improvements to the cooldown timer so it works even if the game client is closed after a jump is requested. The cooldown timer is far more reliable and accurate now.
 
-## Release notes: 0.22.348.0241-beta - Dec 13, 2022
+## Release notes: v0.22.348.0241-beta - Dec 13, 2022
 
 Update to .net 6.0 to support latest version of Observatory Core.
 
-## Release notes: 0.0.92.1935-beta - April 2, 2022
+## Release notes: v0.0.92.1935-beta - April 2, 2022
 
 Update 11 broke Fleet Commander which relied on `StationName`/`StationType` properties in Location events. This fixes it.
 
-## Release notes: 0.0.30.1958-beta - January 30, 2022
+## Release notes: v0.0.30.1958-beta - January 30, 2022
 
 Initial beta release.
