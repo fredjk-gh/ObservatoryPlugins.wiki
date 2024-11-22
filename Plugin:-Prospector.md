@@ -18,6 +18,14 @@ None yet.
 
 # Changelog
 
+## Release notes: v1.0.3.32704 - Nov 22, 2024
+
+* Added Min Density a setting (for determining if ring is suitable for announcing).
+* Minor display string improvements.
+* Uses new signing cert.
+* Support for ObsCore 1.0 features; notably About info.
+* Updates for ObsCore 1.2 (in preview).
+
 ## Release notes: 0.24.143.0120-beta - May 21, 2024
 
 * Minor updates, internal refactoring. Starting work on material prospecting, however nothing is really exposed/visible.
