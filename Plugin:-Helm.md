@@ -15,7 +15,7 @@ None yet.
 
 # Changelog
 
-## Release notes: v1.0.3.32704 - Nov 22, 2024
+## Release notes: v1.0.3.32704-beta - Nov 22, 2024
 
 Minimal functional change here. Waiting for for more time and attention for a re-write.
 
