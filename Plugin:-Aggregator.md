@@ -38,6 +38,13 @@ The ✅ or "Interest Tracking" column allows you to mark notifications with inte
 
 # Changelog
 
+## Release notes: v1.0.3.32704 - Nov 22, 2024
+
+Super minor changes only:
+
+* Ensure ships are tracked per commander. Detect ship name changes when explicitly renamed.
+* Updates for ObsCore 1.2 (in preview).
+
 ## Release notes: v1.0.2.30804 - November 3, 2024
 
 This update includes improved ship-tracking logic (persisted over application restarts), add auto-marking when body targeted option and functionality. Notifications for specific bodies with non-body titles but no extended details are shifted right one column to align nicely. Better handling of multi-line notifications and now sizes to fit available space (with line wrapping in some columns).
