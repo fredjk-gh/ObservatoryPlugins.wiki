@@ -9,7 +9,8 @@ Features of the v1.0.0 release:
 *   Provides an "interest tracking" column -- details below.
 *   A "jump to plugin" feature -- Click on the plugin name in the "Sender" column to focus the plugin which generated the notification.
 *   Supports multiple commanders.
-*   Is themeable to a degree.
+*   Is themeable.
+*   Auto or manual column sizing mode (>= 1.0.4) which remembers the size and order of grid columns.
 
 The ✅ or "Interest Tracking" column allows you to mark notifications with intent to visit.
 *   While FSSing the system, target a body to mark it as interesting. Alternatively, you can manually click the 🔍 icon to mark something as interesting. When marked, the column displays an empty checkbox icon (denoting it as something to do).
@@ -37,6 +38,15 @@ The ✅ or "Interest Tracking" column allows you to mark notifications with inte
         *  🌋: Body has geological signals (includes count)
 
 # Changelog
+
+## Release notes: v1.0.4.25046 - Feb 15, 2025
+
+New feature: new manual column sizing mode (by request). Manual column sizes and column ordering (in either mode) are now saved and restored.
+
+Other changes:
+*   Improvements to handling barycenters and mislabeling things as "Primary Star" (especially when scanning nav beacons in core systems where body names do not contain the system name as a substring, ie. Sol).
+*   Improvements to updating ship names in the grid.
+*   Minor versioning adjustments.
 
 ## Release notes: v1.0.3.32704 - Nov 22, 2024
 
