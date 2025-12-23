@@ -23,11 +23,11 @@ There are a lot of Settings. Take a look at recommended settings (as of May 2024
 ![image](https://github.com/fredjk-gh/ObservatoryPlugins/assets/54195004/42a7a8ad-6574-4661-ab7c-ee688c99d346)
 
 ## General
-*  Records file usage: EDAstro provides a standard "everything" galactic records file AND a proc-gen only records file (Thanks to Cmdr Ovidius for creating the proc-gen file for this plugin!). The proc-gen only file does not contain hand-placed objects -- many of which hold unbreakable records. This makes finding records a fairer (and funner) game. These record files are updated at most once per week at startup. There are 3 options for how the plugin handles records:
+*  Records file usage: EDAstro provides a standard "everything" galactic records file AND a proc-gen only records file (Thanks to Cmdr Ovidius for creating the proc-gen file for this plugin!). The proc-gen only file does not contain hand-placed objects -- many of which hold unbreakable records. This makes finding records a fairer (and more fun) game. These record files are updated at most once per week at startup. There are 3 options for how the plugin handles records:
    *  Ignore proc-gen: Hardcore mode! Only look for new galactic records including un-beatable hand-placed objects.
    *  Only use proc-gen records: Compare proc-gen bodies to proc-gen records. But if you visit a hand-place galactic record, mention it.
    *  Use both: Proc-gen objects will be compared against both sets of records. Non-proc-gen objects will be compared against only Galactic records.
-*  Only consider 1st discovered objects: If it's already discovered? Who care about it! Only check records for stuff you found first!
+*  Only consider 1st discovered objects: If it's already discovered? Who cares about it! Only check records for stuff you found first!
 *  Track personal bests, Tallies and new Codex Entries: If you only want to compare against galactic records, leave this off. But you're missing out on most of the fun.
 
 ## Notifications
@@ -62,6 +62,8 @@ Planets:
 *   Surface Gravity
 *   Surface Pressure
 *   Odyssey bio count
+*   **New in v1.0.4.25357**! Similarity score for ELWs
+    *   Estimates how similar an ELW is to Earth and Mars by measuring differences between various properties. Visiting Earth will result in an Earth similarity score of 0 (no differences). Visiting Mars will result in a Mars similarity score of 0. This works best if you are using ProcGen records (otherwise visiting Sol will pin this to 0). This is complemented with the Custom Criteria in the [forum thread](https://forums.frontier.co.uk/threads/how-close-to-earth-is-your-elw-a-scoring-method.354719/post-10491190).
 
 Planets and Stars:
 
@@ -93,6 +95,12 @@ Systems:
 Got suggestions for something else? File an issue to suggest it.
 
 # Changelog
+
+## Release notes: v1.0.4.25357 - Dec 23, 2025
+
+Minor update to fix loading issues in ObsCore 1.4.x.
+
+Also add a new Earth/Mars similarity score record (enabled by a setting). Read-all recommended after enabling.
 
 ## Release notes: v1.0.3.32704 - Nov 22, 2024
 
