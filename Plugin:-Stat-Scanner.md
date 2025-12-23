@@ -63,7 +63,7 @@ Planets:
 *   Surface Pressure
 *   Odyssey bio count
 *   **New in v1.0.4.25357**! Similarity score for ELWs
-    *   Estimates how similar an ELW is to Earth and Mars by measuring differences between various properties. Visiting Earth will result in an Earth similarity score of 0 (no differences). Visiting Mars will result in a Mars similarity score of 0. This works best if you are using ProcGen records (otherwise visiting Sol will pin this to 0). This is complemented with the Custom Criteria in the [forum thread](https://forums.frontier.co.uk/threads/how-close-to-earth-is-your-elw-a-scoring-method.354719/post-10491190).
+    *   Estimates how similar an ELW is to Earth and Mars by measuring differences between various properties. Visiting Earth will result in an Earth similarity score of 0 (no differences). Visiting Mars will result in a Mars similarity score of 0. This works best if you are using ProcGen records (otherwise visiting Sol will pin this to 0). This is complemented with the Custom Criteria in the [forum thread](https://forums.frontier.co.uk/threads/how-close-to-earth-is-your-elw-a-scoring-method.354719/post-10491190) and find the latest similarity score custom criteria [here](https://forums.frontier.co.uk/threads/how-close-to-earth-is-your-elw-a-scoring-method.354719/post-10491979).
 
 Planets and Stars:
 
