@@ -63,6 +63,6 @@ NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need 
 # Stat Scanner
 
 *  Status: Released + Beta
-*  Download latest stable (requires Observatory Core >= 1.2.x): [ObservatoryStatScanner-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryStatScanner-v1.0.3.32704-beta.eop) (Nov 22, 2024)
-*  Download Beta (requires Observatory Core >= 1.2.x): [ObservatoryStatScanner-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryStatScanner-v1.0.3.32704-beta.eop) (Nov 22, 2024)
+*  Download latest stable (requires Observatory Core >= 1.4.x): [ObservatoryStatScanner-v1.0.4.25357.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.4.25357/ObservatoryStatScanner-v1.0.4.25357.eop) (Dec 23, 2025)
+*  Download Beta (requires Observatory Core >= 1.4.x): [ObservatoryStatScanner-v1.0.4.25357.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.4.25357/ObservatoryStatScanner-v1.0.4.25357.eop) (Dec 23, 2025)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Stat-Scanner)
