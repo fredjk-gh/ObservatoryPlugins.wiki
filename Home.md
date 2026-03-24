@@ -37,32 +37,32 @@ NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need 
 # Archivist (Beta as of 2024/5/21)
 
 *  Status: Beta
-*  Download Beta (requires Observatory Core >= 1.2.x): [ObservatoryArchivist-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryArchivist-v1.0.3.32704-beta.eop) (Nov 22, 2024)
+*  Download Beta (requires Observatory Core >= 1.2.x): [Archivist-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/Archivist-v1.4.0.26035-beta.eop) (Feb 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Archivist)
 
 # Fleet Commander
 
 *  Status: Released + Beta
 *  Download latest stable (requires Observatory Core >= 1.2.x): [ObservatoryFleetCommander-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryFleetCommander-v1.0.3.32704-beta.eop) (Nov 22, 2024)
-*  Download Beta (requires Observatory Core >= 1.2.x): [ObservatoryFleetCommander-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryFleetCommander-v1.0.3.32704-beta.eop) (Nov 22, 2024)
+*  Download Beta (requires Observatory Core >= 1.4.3): [FleetCommander-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/FleetCommander-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Fleet-Commander)
 
 # Helm (Beta as of 2024/5/21)
 
 *  Status: Beta
-*  Download Beta (requires Observatory Core >= 1.2.x): [ObservatoryHelm-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryHelm-v1.0.3.32704-beta.eop) (Nov 22, 2024)
+*  Download Beta (requires Observatory Core >= 1.4.3): [Helm-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/Helm-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Helm)
 
 # Prospector
 
 *  Status: Released + Beta
 *  Download latest stable (requires Observatory Core >= 1.2.x): [ObservatoryProspectorBasic-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryProspectorBasic-v1.0.3.32704-beta.eop) (Nov 22, 2024)
-*  Download Beta (requires Observatory Core >= 1.2.x): [ObservatoryProspectorBasic-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryProspectorBasic-v1.0.3.32704-beta.eop) (Nov 22, 2024)
+*  Download Beta (requires Observatory Core >= 1.4.3): [ProspectorBasic-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/ProspectorBasic-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Prospector)
 
 # Stat Scanner
 
 *  Status: Released + Beta
 *  Download latest stable (requires Observatory Core >= 1.4.x): [ObservatoryStatScanner-v1.0.4.25357.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.4.25357/ObservatoryStatScanner-v1.0.4.25357.eop) (Dec 23, 2025)
-*  Download Beta (requires Observatory Core >= 1.4.x): [ObservatoryStatScanner-v1.0.4.25357.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.4.25357/ObservatoryStatScanner-v1.0.4.25357.eop) (Dec 23, 2025)
+*  Download Beta (requires Observatory Core >= 1.4.x): [StatScanner-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/StatScanner-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Stat-Scanner)
