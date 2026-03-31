@@ -16,6 +16,8 @@ After copying in .eop file(s) or installing any plugin(s), always close and re-l
 
 # AutoUpdater
 
+NOTE: This plugin is deprecated and will be removed very shortly. It does not work properly with 1.4.x Observatory Core.
+
 This plugin allows you to install other plugins and keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.
 
 After installation, be sure to look at the each plugin's options and adjust as you like and see if any further actions are required (ie. read-all).
