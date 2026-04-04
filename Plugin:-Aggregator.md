@@ -1,28 +1,34 @@
 The Aggregator plugin is a notification log -- collecting notifications from all other plugins into one place to reduce the number of times you need to switch between plugins. When supported, Aggregator can display extended information not visible in the source plugin or other modes of notification (ie. popup, voice).
 
-Features of the v1.0.0 release:
+![Screenshot](https://github.com/user-attachments/assets/83aadfa1-daf6-4c3b-826c-46090af95ba2)
 
-![Screenshot 2024-09-26 225704](https://github.com/user-attachments/assets/42b6d968-ae05-45bf-bc18-1f1444538412)
-
-*   A DataGridView-based UI grouped by body with a summary row showing key values for each body. Notifications associated with each body grouped below. Body summaries with no associated notifications can be hidden (default). Hover over the icons in the system and body summary rows to see an explanation of what they mean. (There's also a guide below in the Tips section.)
+Features include:
+*   A DataGridView-based UI grouped by body with a summary row showing key values for each body. Notifications associated with each body are grouped below the body summary row. Body summaries with no associated notifications can be hidden (default). Hover over the icons in the system and body summary rows to see an explanation of what they mean. Stars, planets, rings and barycentres can all have summary rows and grouped notifications.
 *   The font size is scalable (larger or smaller relative to the app default application font size).
-*   Provides an "interest tracking" column -- details below.
+*   Functions as an "interest tracking" checklist; details below.
 *   A "jump to plugin" feature -- Click on the plugin name in the "Sender" column to focus the plugin which generated the notification.
 *   Supports multiple commanders.
-*   Is themeable.
+*   Natively themeable. Icons are also fully themeable (where applicable) and platform independent (meaning they should look the same on Windows and Linux).
 *   Auto or manual column sizing mode (>= 1.0.4) which remembers the size and order of grid columns.
+*   >= 1.4: Integrates with the in-system routing function in Matt G's Evaluator plugin.
+*   >= 1.4: Supports data provided by my [Archivist](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Archivist) plugin which allows more accurate pre-filling on launch, and viewing of long previously visited system information and auto-loading of data for systems in the bubble.
+*   A toolbar with commonly accessed tools including:
+    *   A button to open the plugin's About window.
+    *   >= 1.4: Font size adjustment buttons (which adjust the saved setting and dynamically scales the view).
+    *   >= 1.4: A visibility toggle to show or hide summary rows for bodies with no notifications.
+    *   A button to open settings.
 
-The ✅ or "Interest Tracking" column allows you to mark notifications with intent to visit.
+The "Interest Tracking" column allows you to mark notifications with intent to visit.
 *   While FSSing the system, target a body to mark it as interesting. Alternatively, you can manually click the 🔍 icon to mark something as interesting. When marked, the column displays an empty checkbox icon (denoting it as something to do).
-*   When you've either DSSed or landed on a marked body, the empty checkbox will automatically be checked (✅). Alternatively, click the empty checkbox to check it. Note that this marked completed state is not persisted.
+*   When you've either DSSed or landed on a marked body, the empty checkbox will automatically be checked (✅). Alternatively, click the empty checkbox to check it. Note that this marked completed state is not persisted (but may be re-applied when the app starts up for the current system).
 *   In any state, right-clicking the column will reset to the default state (🔍). Clicking on an already completed item will also cycle back to the initial state.
 
 # Tips
 
-*  Older versions of plugins will not support all available features (for example grouping with other notifications for the same body or the jump-to-plugin feature). For the best experience, keep your plugins up-to-date!
-*  Several icons are used. Here's what they mean:
+*  Older versions of other plugins may not support all available features (for example grouping with other notifications for the same body or the jump-to-plugin feature). For the best experience, keep your plugins up-to-date!
+*  Several icons are used. Here's what they mean (and you can hover them in app to get a tooltip with details):
     *  System-level:
-        *  🆕: System is undiscovered.
+        *  🆕: System is undiscovered. (This is based on the primary star discovery state. Other bodies may differ.)
         *  💯: All bodies have been scanned (FSSAllBodiesFound event has fired).
         *  ⛽: System contains a scoopable star.
     * Body-level:
@@ -31,6 +37,7 @@ The ✅ or "Interest Tracking" column allows you to mark notifications with inte
         *  🪐: Body is a gas giant
         *  🌏: Body is an earthlike
         *  🌑: Body is some other planet type (MR, HMC, RB, IB, WW, AW)
+        *  🆕: Body is undiscovered. This may be true some bodies even if the primary star is discovered.
         *  💰: Body is high value (ELW, WW, AW or Terraformable)
         *  🌐: Body has been mapped by the current commander
         *  🛬: Body is landable
@@ -38,6 +45,33 @@ The ✅ or "Interest Tracking" column allows you to mark notifications with inte
         *  🌋: Body has geological signals (includes count)
 
 # Changelog
+
+## Release notes: v1.0.4.25046 (beta) - Feb 3, 2026
+
+* UI improvement -- particularly for non-Windows users. This release uses fully themeable images instead of emoji characters. Also, rendering performance improvements.
+* Rings and Barycentres are now first-class items in the grid.
+* Fixed integration with Evaluator's in-system routing.
+* New integration with Archivist data sharing features.
+ 
+New functionality
+* Built-in auto-update checks.
+* Support for cached journals and notifications provided by Archivist. This facilitates:
+  * Essentially full "rehydration" when restarting the app or revisiting a system you've already visited.
+  * Data is Auto-populated by Archivist for bubbles in the system which have Nav Beacons. No need to actually visit the Nav Beacon (unless, of course, you want to resolve unidentified signal sources, for example).
+  * Revisit the output of a previous system by sharing cached content from Archivist manually.
+* Updated integration between the Interest tracking checklist and Matt G's Evaluator: When you target a body (notably during FSS), it asks Evaluator to include it in the in-system route.
+* Rings and Barycentres are now first class items in the grid.
+
+Improvements
+* Throttled grid repaints for improved app performance.
+* UI looks much better everywhere, notably on non-Windows operating systems which do not have the Segoe UI font family. The previous version relied quite heavily on the Emoji provided by that font, and not having that font resulted in a considerably degraded experience.
+  * Full themeability with the rest of Observatory is maintained with this conversion to image-based visuals.
+* Adjust zoom from the toolbar; no need to open settings. Toolbar also includes a button to toggle visibility of body summary rows with no associated notifications.
+
+Under the hood
+* Extensive use of shared code included in the PluginCommon library for improved consistency across plugins and less duplicated code.
+* A number of bug fixes and lots of code refactoring.
+* Packaged using the new Observatory plugin package format.
 
 ## Release notes: v1.0.4.25046 - Feb 15, 2025
 
