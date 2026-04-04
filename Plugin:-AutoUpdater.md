@@ -11,6 +11,12 @@ NOTE: To enable auto-updating any plugin listed as "Beta", you will need to enab
 
 # Changelog
 
+## Release Notes: v1.4.0.26035 (beta) - Feb. 3, 2026
+
+**After v1.4.x, this plugin will no longer be necessary and it will not be updated further. You can use the existing version of AutoUpdater to install new versions of the other plugins (as it won't detect they are installed), restart to activate them and then delete the AutoUpdater plugin from your installation. Auto-update functionality is built into all other plugins directly now.**
+
+This version of the plugin just tells you that it's deprecated and to uninstall it.
+
 ## Release notes: v1.0.3.32704 - Nov 22, 2024
 
 * Documentation URL update.
