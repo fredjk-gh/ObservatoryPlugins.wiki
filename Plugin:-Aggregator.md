@@ -47,11 +47,6 @@ The "Interest Tracking" column allows you to mark notifications with intent to v
 # Changelog
 
 ## Release notes: v1.0.4.25046 (beta) - Feb 3, 2026
-
-* UI improvement -- particularly for non-Windows users. This release uses fully themeable images instead of emoji characters. Also, rendering performance improvements.
-* Rings and Barycentres are now first-class items in the grid.
-* Fixed integration with Evaluator's in-system routing.
-* New integration with Archivist data sharing features.
  
 New functionality
 * Built-in auto-update checks.
@@ -67,6 +62,8 @@ Improvements
 * UI looks much better everywhere, notably on non-Windows operating systems which do not have the Segoe UI font family. The previous version relied quite heavily on the Emoji provided by that font, and not having that font resulted in a considerably degraded experience.
   * Full themeability with the rest of Observatory is maintained with this conversion to image-based visuals.
 * Adjust zoom from the toolbar; no need to open settings. Toolbar also includes a button to toggle visibility of body summary rows with no associated notifications.
+* Body Summary rows for stars now includes the star age.
+* Body-level NEW icons (for spotting those juicy undiscovered high value bodies in previously visited systems).
 
 Under the hood
 * Extensive use of shared code included in the PluginCommon library for improved consistency across plugins and less duplicated code.
