@@ -10,59 +10,87 @@ Each download is an `.eop` file.
 
 *  If you installed Observatory Core via the installer, just close Observatory Core and double click the `.eop` file. Observatory Core will launch, and unpack the plugin (and any dependencies) for you. Repeat for each plugin to install.
 *  If you installed Observatory Core via a `.zip` package, simply copy the `.eop` file(s) into the `.\plugins` sub-folder of your installation location.
-*  With the latest beta version of AutoUpdater (requires the test version of Observatory Core 0.3), you can simply install AutoUpdater and use it to install other plugins.
 
-After copying in .eop file(s) or installing any plugin(s), always close and re-launch Observatory Core and check each newly installed plugin for further guidance (ie. for setup or read-all).
+After copying in .eop file(s) or installing any plugin(s), always close and re-launch Observatory Core.
 
-# AutoUpdater
+After checking and adjusting settings, I recommend running `Read All`.
+# Plugins
 
-NOTE: This plugin is deprecated and will be removed very shortly. It does not work properly with 1.4.x Observatory Core.
+**NOTE:** 2026/2/3: Changelogs aren't up-to-date with latest major beta release. I'll be doing that over the next week or two as I work out the bugs and prepare stable releases.
 
-This plugin allows you to install other plugins and keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted.
+## AutoUpdater - Deprecated (NEW)
 
-After installation, be sure to look at the each plugin's options and adjust as you like and see if any further actions are required (ie. read-all).
+**After v1.4.0.26035, this plugin will no longer be necessary. You can use the existing version of AutoUpdater to install new versions of the other plugins (as it won't detect they are installed), restart to activate them and then delete the AutoUpdater plugin from your installation. Auto-update functionality is built into every plugin now.**
+
+This plugin keeps all plugins listed here (including itself) up-to-date after installation. After a release of an installed plugin is posted to GitHub, it will download the updated versions so it can be used after ObservatoryCore is restarted. You can also install other plugins using the new UI (Beta).
+
+After installation, be sure to look at the plugin's options and adjust as you like.
 
 NOTE: To enable auto-updating any plugin listed as "Beta", below, you will need to enable the "Use beta versions" option.
 
-*  Status: Released + Beta
-*  Download latest stable (requires Observatory Core >= 1.2.x): [ObservatoryPluginAutoUpdater-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryPluginAutoUpdater-v1.0.3.32704-beta.eop) (Nov. 22, 2024)
-*  Download Beta (requires Observatory Core >= 1.2.x): [ObservatoryPluginAutoUpdater-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryPluginAutoUpdater-v1.0.3.32704-beta.eop) (Nov. 22, 2024)
+*  Status: Deprecated
+*  Download Beta (requires Observatory Core >= 1.4.3): [PluginAutoUpdater-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/PluginAutoUpdater-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-AutoUpdater)
 
-# Aggregator (Released as of 2024/9/26)
+## Aggregator
+
+The Aggregator plugin is a notification log -- collecting notifications from all other plugins into one place to reduce the number of times you need to switch between plugins.
 
 *  Status: Released + Beta
 *  Download latest stable (requires Observatory Core >= 1.2.7): [ObservatoryAggregator-v1.0.4.25046.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.4.25046/ObservatoryAggregator-v1.0.4.25046.eop) (Feb 15, 2025)
-*  Download Beta (requires Observatory Core >= 1.2.7): [ObservatoryAggregator-v1.0.4.25046.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.4.25046/ObservatoryAggregator-v1.0.4.25046.eop) (Feb 15, 2025)
+*  Download Beta (requires Observatory Core >= 1.4.3): [Aggregator-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/Aggregator-v1.4.0.26035-beta.eop) (Feb 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Aggregator)
 
-# Archivist (Beta as of 2024/5/21)
+## Archivist
+
+The Archivist plugin captures exploration related journals and stores them in a database for later re-use either by re-sending journal entries to other plugins or by allowing you to search/browse the journal entries yourself (pretty printed) and copy them out for other uses.
 
 *  Status: Beta
 *  Download Beta (requires Observatory Core >= 1.2.x): [Archivist-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/Archivist-v1.4.0.26035-beta.eop) (Feb 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Archivist)
 
-# Fleet Commander
+## Fleet Commander
+
+A companion for fleet carrier owners. My favourite feature is the jump cooldown timer. Beta includes Spansh carrier routing integration.
 
 *  Status: Released + Beta
 *  Download latest stable (requires Observatory Core >= 1.2.x): [ObservatoryFleetCommander-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryFleetCommander-v1.0.3.32704-beta.eop) (Nov 22, 2024)
 *  Download Beta (requires Observatory Core >= 1.4.3): [FleetCommander-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/FleetCommander-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Fleet-Commander)
 
-# Helm (Beta as of 2024/5/21)
+## Helm
+
+Currently testing the following features:
+
+- Complete UI Overhaul
+- Low fuel warnings and advising of scoopable stars (or lack thereof) along the neutron highway.
+- High gravity heads-up when approaching a relatively high gravity planet.
+- Tracks your route progress and provides session stats.
+- Injects the last plotted route for the current commander at game startup. (Useful when the game forgets the destination after switching commanders.)
+
+Suggestions welcomed!
 
 *  Status: Beta
 *  Download Beta (requires Observatory Core >= 1.4.3): [Helm-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/Helm-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Helm)
 
-# Prospector
+## Prospector
+
+Prospector is a miner's must-have tool, assisting you through the entire prospecting and mining workflow.
+
+-  It will call out mineable rings when you FSS a body.
+-  When you DSS a ring, it will tell you if any hotspots of interest are found (which you normally have to look navigation panel or point your ship at every spot to see).
+-  When you launch a prospector, it will tell you either there's nothing of interest or tell you it's a good rock (based on a configurable threshold for laser mining or if a core of interest is found).
+-  It also provides a static display of the content of your cargo hold (limpets vs. paydirt).
 
 *  Status: Released + Beta
 *  Download latest stable (requires Observatory Core >= 1.2.x): [ObservatoryProspectorBasic-v1.0.3.32704-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.3.32704-beta/ObservatoryProspectorBasic-v1.0.3.32704-beta.eop) (Nov 22, 2024)
 *  Download Beta (requires Observatory Core >= 1.4.3): [ProspectorBasic-v1.4.0.26035-beta.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.4.0.26035-beta/ProspectorBasic-v1.4.0.26035-beta.eop) (Feb. 3, 2026)
 *  [Details / Changelog](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Prospector)
 
-# Stat Scanner
+## Stat Scanner
+
+This plugin monitors your discoveries to see if your discovery is near, tied with or better than a known record. It can also track personal bests!
 
 *  Status: Released + Beta
 *  Download latest stable (requires Observatory Core >= 1.4.x): [ObservatoryStatScanner-v1.0.4.25357.eop](https://github.com/fredjk-gh/ObservatoryPlugins/releases/download/v1.0.4.25357/ObservatoryStatScanner-v1.0.4.25357.eop) (Dec 23, 2025)
