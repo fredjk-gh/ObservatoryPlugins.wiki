@@ -10,12 +10,12 @@ Features include:
 *   Supports multiple commanders.
 *   Natively themeable. Icons are also fully themeable (where applicable) and platform independent (meaning they should look the same on Windows and Linux).
 *   Auto or manual column sizing mode (>= 1.0.4) which remembers the size and order of grid columns.
-*   >= 1.4: Integrates with the in-system routing function in Matt G's Evaluator plugin.
-*   >= 1.4: Supports data provided by my [Archivist](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Archivist) plugin which allows more accurate pre-filling on launch, and viewing of long previously visited system information and auto-loading of data for systems in the bubble.
+*   &gt;= 1.4: Integrates with the in-system routing function in Matt G's Evaluator plugin.
+*   &gt;= 1.4: Supports data provided by my [Archivist](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Archivist) plugin which allows more accurate pre-filling on launch, and viewing of long previously visited system information and auto-loading of data for systems in the bubble.
 *   A toolbar with commonly accessed tools including:
     *   A button to open the plugin's About window.
-    *   >= 1.4: Font size adjustment buttons (which adjust the saved setting and dynamically scales the view).
-    *   >= 1.4: A visibility toggle to show or hide summary rows for bodies with no notifications.
+    *   &gt;= 1.4: Font size adjustment buttons (which adjust the saved setting and dynamically scales the view).
+    *   &gt;= 1.4: A visibility toggle to show or hide summary rows for bodies with no notifications.
     *   A button to open settings.
 
 The "Interest Tracking" column allows you to mark notifications with intent to visit.
