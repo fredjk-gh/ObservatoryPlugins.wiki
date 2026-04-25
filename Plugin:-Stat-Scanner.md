@@ -49,8 +49,8 @@ There are a lot of Settings. Take a look at recommended settings (as of v1.4):
    *   You might be able to tie a record. Some records are more likely to be tied (ie. it's a game-level maximum) and as a result, those records could trigger very frequently. However, EDAstro's data includes the # of objects known to have this maximum value -- so if there's more than X objects tied for this record, it's not really interesting, so we don't mention it.
    *   Values can range from 1,000 .. 100,000. Lower values means less noise -- and you are only told about rarer, more interesting ties.
 
-** All remaining Records, Personal bests/tallies options:
-*  Check/Tally/Track [X]: Select what records, tallies, and personal bests you want to track.
+*  All remaining Records, Personal bests/tallies options:
+  *  Check/Tally/Track [X]: Select what records, tallies, and personal bests you want to track. Details in the next section.
 
 # Records, etc.
 The initial release of the plugin watches records for the following variables/attributes and body classes (as applicable):
