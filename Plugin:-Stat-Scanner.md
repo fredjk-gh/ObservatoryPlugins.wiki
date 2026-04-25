@@ -99,11 +99,11 @@ Do you have suggestions for something else? File an issue to suggest it.
 ## Release notes: v1.4.0.26035 - Feb 3, 2026
 
 New functionality
-*  Built-in auto-update checks.
-*  New records:
-  *  Earth/Mars similarity score record
-  *  Semi-Major Axis record (by request)
-*  Output a summary of current commander's personal bests at startup.
+* Built-in auto-update checks.
+* New records:
+  * Earth/Mars similarity score record
+  * Semi-Major Axis record (by request)
+* Output a summary of current commander's personal bests at startup.
 
 Under the hood
 *  Extensive use of shared code included in the PluginCommon library.
