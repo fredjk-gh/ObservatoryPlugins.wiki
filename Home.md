@@ -16,8 +16,6 @@ After copying in .eop file(s) or installing any plugin(s), always close and re-l
 After checking and adjusting settings, I recommend running `Read All`.
 # Plugins
 
-**NOTE:** 2026/2/3: Changelogs aren't up-to-date with latest major beta release. I'll be doing that over the next week or two as I work out the bugs and prepare stable releases.
-
 ## AutoUpdater - Deprecated (NEW)
 
 **After v1.4.0.26035, this plugin will no longer be necessary. You can use the existing version of AutoUpdater to install new versions of the other plugins (as it won't detect they are installed), restart to activate them and then delete the AutoUpdater plugin from your installation. Auto-update functionality is built into every plugin now.**
