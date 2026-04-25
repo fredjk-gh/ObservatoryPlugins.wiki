@@ -1,19 +1,24 @@
 This plugin is an essential assistant for Carrier owners who regularly move their carriers. Features:
 
-*   Tracks carrier tritium levels, used capacity and carrier balance. These displays have tool-tips with more detail.
-*   Tracks jump cooldowns and notifies you when you can schedule a new jump (taking into account the actual jump time provided by the game).
+*   Tracks carrier fuel depot levels, used capacity and carrier balance (where available; squadron carrier data does not include cargo usage details). These displays have tool-tips with more detail.
+*   Tracks jump cooldowns and notifies you when you can schedule a new jump (using the actual jump time provided by the game). Supports configuring a custom sound.
 *   Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
-*   Supports multiple commanders with carriers.
-*   Provides on-screen countdowns (for jump and cooldown) which can be popped out into a resizable window (which remembers its size and position).
-*   Is fully [themable](/usage/themes).
+*   Supports multiple commanders with carriers and squadron carriers.
+*   Provides on-screen countdowns (for jump and cooldown) which can be popped out into a resizable window (which remembers its size and position) by right-clicking on the carrier name in the countdown window.
+*   Is fully [themable](https://observatory.xjph.net/usage/themes).
+*   Beta: Provides inventory viewer to help track what's on the carrier. You can edit the inventory content and this is necessary because there are too many ways for the content to get out of sync due to data missing in the journal.
 
-![Screenshot 2024-11-16 220305](https://github.com/user-attachments/assets/a8b434b8-2137-4054-bb2c-ab967a1bd815)
+![Screenshot 2026-04-25 150354](https://github.com/user-attachments/assets/15993ed9-6c59-4ef6-a23d-7b307da31d60)
+
+Inventory viewer:
+![Screenshot 2026-04-25 150407](https://github.com/user-attachments/assets/39388b0f-d0fb-4c94-be30-6476e643b161)
 
 # Tips
 
-*   Perform a read-all after installing v1.x to discover known carriers. Known carriers are now cached and thus always known (for all commanders) once the read-all is complete.
-*   The carrier balance, used capacity and tritium levels can be refreshed by opening the carrier admin UI in-game. The tooltip for these fields indicate last time these values were refreshed.
-*   If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data is quite difficult.
+*   Perform a read-all after installing to discover known carriers. Known carriers are now cached and thus always known (for all commanders) once the read-all is complete.
+*   The carrier balance, used capacity and tritium levels can be refreshed by opening the carrier admin UI in-game (generating a CarrierStats event). The tooltip for these fields indicate last time these values were refreshed.
+*   If the plugin loses track of where your carrier position while following a route, right-click the system you're in within the route listbox and select "Set current position". Tracking carrier position based on journal data can be difficult; see the history below.
+*   In the Inventory viewer (>= v1.4), if the view appears to become unresponsive to mouse clicks, you are locked in row edit mode in the inventory grid. Either complete your edit so that values are valid (mouse tooltips in each cell explain what needs to be fixed) or press `Esc` to discard the changes and cancel the edit which will unlock edit mode and make things responsive again.
 
 # A bit of History
 
@@ -30,13 +35,38 @@ While implementing Spansh route support, I discovered several other inconsistenc
 * Tracking carrier position from Journals is hard: https://issues.frontierstore.net/issue-detail/63628
 * CarrierJump is missing carrier information when on-foot: https://issues.frontierstore.net/issue-detail/63633
 
+As part of of the [Vanguards release](https://www.elitedangerous.com/update-notes/4-2-0-0) (Aug. 19, 2025), Squadron carriers were added to the game. While they function much like player-owned carriers, they have different limits and the journal data for them is even less consistent. However, there are now CarrierLocation journale events emitted at game load which at least improve our knowledge about where a carrier is. However, cargo space usage and other data is even less available (there is still no Carrier inventory type of event). There are additional Squadron events and Squadron Carrier events with this release.
+
 # Changelog
+
+## Release notes: v1.4.0.26035-beta - Feb. 3, 2026
+
+New functionality:
+* Built-in auto-update checks.
+* Support for Squadron carriers and related new Journals (including CarrierLocation). Better late than never, right?
+  * Note that available carrier capacity may be incorrect for Squadron carriers because the CarrierStats event doesn't reflect the squadron bank.
+* More granular tracking of known commanders being on-board known carriers.
+* Jump cancellation cooldown timer (yes, there's a 1 minute cooldown for cancelling!).
+* Jump cooldown timer end sound notification (using a user-provided custom sound).
+* Timer window now can be borderless AND transparent. Right click on the countdown title to access the context menu for this. It is not click-through.
+* Beta: Inventory and trade tracker window (which includes bartender commodities for player carriers). The inventory list is editable because the data WILL get out of sync because there's currently limited/incomplete data for this in the journals. There are many tool-tips that provide guidance on how to use the editor. Inventory contents are preserved over read-alls.
+* Minor improvements to displayed stats.
+* Added an option to use in-game time (vs. local time)
+* Updated the collapsible box to a new implementation from PluginCommon.
+* Add Drag & Drop re-ordering of carrier cards (position and expanded state are not saved at this time).
+
+Under the hood:
+* Extensive use of shared code included in the new PluginCommon library.
+* All icons migrated to PluginCommon and quality improved.
+* Can use Archivist to cache positions and provide cached positions (falling back to in-memory caching and EDGIS).
+* A lot of the code for talking to the Spansh Carrier Router API and the resulting data objects have been refactored into PluginCommon.
+* Fixed a crash when exporting content while at the last system in a route.
 
 ## Release notes: v1.0.3.32704 - Nov 22, 2024
 
 Mostly minor changes, except for the first item:
 
-* Add support for plotting and handling multiple-destination routes.
+* Add support for plotting and handling multiple-waypoint routes.
 * Theming improvements (including themeable fuel gauge and title label and fixed theming of icon buttons).
 * Removed the settings cog button (redundant in Core 1.2).
 * Improve error handling around plotting routes to systems not known by Spansh (reported via discord).
