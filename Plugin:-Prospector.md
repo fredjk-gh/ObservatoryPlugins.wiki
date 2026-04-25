@@ -1,22 +1,33 @@
-Prospector is a miner's must-have tool, assisting you through the entire prospecting and mining workflow. Features include:
+Prospector is a helpful miner's tool, assisting you through the entire prospecting and mining workflow. Features include:
 
 *  A configurable list of commodities you are looking for in settings.
 *  Rings which may contain these commodities are called out when detected via FSS.
 *  Rings which contain hotspots for these commodities are called out when probed via DSS.
 *  While mining, it will call out rocks which exceed the threshold (in settings) of material, or cores.
    *  Note that the game does not provide any information on surface and sub-surface deposits, so you still need to use the Contacts panel for that.
+   *  See also Helm's Prospector card.
 *  Provides a handy overlay of what's in your cargo hold (including limpets!)
+   *  See also Helm's Cargo card.
 *  Plus miscellaneous session statistics.
-
-TODO/Wishlist:
-
-*  Notify if you are undocking in a ship with mining gear but without limpets in cargo!
+*  Notifies if you are undocking in a ship with mining gear but without limpets in cargo!
+*  New in v1.4: Built in auto-updating.
 
 # Tips
 
 None yet.
 
 # Changelog
+
+## Release notes: v1.4.0.26035 - Feb. 3, 2026
+
+New functionality:
+* Built-in auto-update checks
+* Leverage the CargoFile event to better track cargo contents. (Largely superceded by Helm's Cargo card.) Fixes some cargo counting bugs.
+
+Under the hood
+* Increased use of shared code included in the PluginCommon library.
+* Better integration with StellarOverlay by MattG.
+* Bugfixes and code refactoring, read-all performance improvements.
 
 ## Release notes: v1.0.3.32704 - Nov 22, 2024
 
