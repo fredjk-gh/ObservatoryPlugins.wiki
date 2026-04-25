@@ -19,8 +19,8 @@ I have plans to overhaul this plugin with a nicer UI.
 
 # Settings Explained
 
-There are a lot of Settings. Take a look at recommended settings (as of May 2024):
-![image](https://github.com/fredjk-gh/ObservatoryPlugins/assets/54195004/42a7a8ad-6574-4661-ab7c-ee688c99d346)
+There are a lot of Settings. Take a look at recommended settings (as of v1.4):
+![Settings](https://github.com/user-attachments/assets/b7161af7-0526-4638-9f31-251406dff99e)
 
 ## General
 *  Records file usage: EDAstro provides a standard "everything" galactic records file AND a proc-gen only records file (Thanks to Cmdr Ovidius for creating the proc-gen file for this plugin!). The proc-gen only file does not contain hand-placed objects -- many of which hold unbreakable records. This makes finding records a fairer (and more fun) game. These record files are updated at most once per week at startup. There are 3 options for how the plugin handles records:
@@ -29,13 +29,13 @@ There are a lot of Settings. Take a look at recommended settings (as of May 2024
    *  Use both: Proc-gen objects will be compared against both sets of records. Non-proc-gen objects will be compared against only Galactic records.
 *  Only consider 1st discovered objects: If it's already discovered? Who cares about it! Only check records for stuff you found first!
 *  Track personal bests, Tallies and new Codex Entries: If you only want to compare against galactic records, leave this off. But you're missing out on most of the fun.
+*  Show ALL results after a read-all: NOTE that this can have significant performance impacts if you're a long time Commander. Enable this to see the progression of personal bests as you explored. However, it always uses the latest records, so it won't accurately indicate all things that were records, tied records or near records *at the time* due to better records being set since.
+
 
 ## Notifications
 *  Notify [X]: Select what notifications you want to receive.
-   *  Note: Region Codex entries and Tallies can get noisy, so these default to off. However, see the next setting...
-*  Silently notify: If notifications are disabled for anything above, this will silently notify to anything listening.
-   *  Note: This will require a new release of Herald to correctly respect these notification settings.
-   *  Note: Once you have an updated version of Herald, the only thing that will see these notifications is my Aggregator plugin.
+   *  Note: Region Codex entries and Tallies can get noisy, so these default to off. However, see the next option...
+*  Silently notify: If notifications are disabled for anything above, this will silently notify to anything listening (non-vocal, non-popup notification -- plugin only notification listeners, for example Aggregator or Archivist).
 
 ## Tuning
 
@@ -55,6 +55,14 @@ There are a lot of Settings. Take a look at recommended settings (as of May 2024
 # Records, etc.
 The initial release of the plugin watches records for the following variables/attributes and body classes (as applicable):
 
+Planets and Stars:
+
+*   Surface Temperature
+*   Orbital Eccentricity (where applicable)
+*   Orbital Period
+*   Rotational Period
+*   **New in v1.4.x**! Semi-major axis records (by request)
+
 Planets:
 
 *   Planet Mass
@@ -65,36 +73,44 @@ Planets:
 *   **New in v1.0.4.25357**! Similarity score for ELWs
     *   Estimates how similar an ELW is to Earth and Mars by measuring differences between various properties. Visiting Earth will result in an Earth similarity score of 0 (no differences). Visiting Mars will result in a Mars similarity score of 0. This works best if you are using ProcGen records (otherwise visiting Sol will pin this to 0). This is complemented with the Custom Criteria in the [forum thread](https://forums.frontier.co.uk/threads/how-close-to-earth-is-your-elw-a-scoring-method.354719/post-10491190) and find the latest similarity score custom criteria [here](https://forums.frontier.co.uk/threads/how-close-to-earth-is-your-elw-a-scoring-method.354719/post-10491979).
 
-Planets and Stars:
-
-*   Orbital Eccentricity (where applicable)
-*   Orbital Period
-*   Ring Density
-*   Ring Mass
-*   Ring Outer Radius
-*   Ring Width
-*   Rotational Period
-*   Surface Temperature
-
 Stars:
 
 *   Star Mass
 *   Star Radius
 
-Regions:
+Rings:
+*   Ring Density
+*   Ring Mass
+*   Ring Outer Radius
+*   Ring Width
+
+Misc (Region and System misc):
 
 *   Codex confirmations per category
 *   Regions visited tally
-
-Systems:
-
 *   Max bodies count
 *   Odyssey bio count
 *   Undiscovered tally
 
-Got suggestions for something else? File an issue to suggest it.
+Do you have suggestions for something else? File an issue to suggest it.
 
 # Changelog
+
+## Release notes: v1.4.0.26035 - Feb 3, 2026
+
+New functionality
+*  Built-in auto-update checks.
+*  New records:
+  *  Earth/Mars similarity score record
+  *  Semi-Major Axis record (by request)
+*  Output a summary of current commander's personal bests at startup.
+
+Under the hood
+*  Extensive use of shared code included in the PluginCommon library.
+*  Fix a couple interesting bugs resulting in a corrupted/unusable database.
+*  Improvements to database error handling.
+*  Code refactoring and value formatting improvements.
+
 
 ## Release notes: v1.0.4.25357 - Dec 23, 2025
 
