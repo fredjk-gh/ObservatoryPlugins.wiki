@@ -46,8 +46,8 @@ The "Interest Tracking" column allows you to mark notifications with intent to v
 
 # Changelog
 
-## Release notes: v1.0.4.25046 (beta) - Feb 3, 2026
- 
+## Release notes: v1.4.0.26035 (beta) - Feb 3, 2026
+
 New functionality
 * Built-in auto-update checks.
 * Support for cached journals and notifications provided by Archivist. This facilitates:
