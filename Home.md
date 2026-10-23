@@ -44,13 +44,16 @@ A companion for fleet carrier owners. My favourite feature is the jump cooldown 
 
 ## Helm
 
+A flight dashboard featuring at-a-glance displays of lots of in-game data for many activities.
+
 Currently testing the following features:
 
-- Complete UI Overhaul
+- Complete UI Overhaul with configurable, re-orderable, collapsible and pop-out-able cards.
 - Low fuel warnings and advising of scoopable stars (or lack thereof) along the neutron highway.
 - High gravity heads-up when approaching a relatively high gravity planet.
 - Tracks your route progress and provides session stats.
 - Injects the last plotted route for the current commander at game startup. (Useful when the game forgets the destination after switching commanders.)
+- Most features from Prospector have been moved here including prospector and cargo information, including configurable limpet reminders.
 
 Suggestions welcomed!
 
