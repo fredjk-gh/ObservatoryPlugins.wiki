@@ -111,7 +111,7 @@ Under the hood
 *  Improvements to database error handling.
 *  Code refactoring and value formatting improvements.
 
-## Release notes: v1.5.0.26296 - Oct 23, 2026
+## Release notes: v1.5.0.26296 (beta) - Oct 23, 2026
 
 This release includes mostly just minor bug fixes.
 
