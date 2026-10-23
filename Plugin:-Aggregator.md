@@ -4,6 +4,7 @@ The Aggregator plugin is a notification log -- collecting notifications from all
 
 Features include:
 *   A DataGridView-based UI grouped by body with a summary row showing key values for each body. Notifications associated with each body are grouped below the body summary row. Body summaries with no associated notifications can be hidden (default). Hover over the icons in the system and body summary rows to see an explanation of what they mean. Stars, planets, rings and barycentres can all have summary rows and grouped notifications.
+    *   &gt;= 1.5: Added Planetary mining location signal count the body summary icons.
 *   The font size is scalable (larger or smaller relative to the app default application font size).
 *   Functions as an "interest tracking" checklist; details below.
 *   A "jump to plugin" feature -- Click on the plugin name in the "Sender" column to focus the plugin which generated the notification.
@@ -43,8 +44,16 @@ The "Interest Tracking" column allows you to mark notifications with intent to v
         *  🛬: Body is landable
         *  🧬: Body has biological signals (includes count)
         *  🌋: Body has geological signals (includes count)
+        *  💎: Body has Planetary mining locations (includes count)
 
 # Changelog
+
+## Release notes: v1.5.0.26296 (beta) - Oct 23, 2026
+
+* Add support for Planetary Mining signals.
+* Rendering performance improvements.
+* Fixed setting regression due to missing saves.
+* Other bug fixes.
 
 ## Release notes: v1.4.0.26035 (beta) - Feb 3, 2026
 
