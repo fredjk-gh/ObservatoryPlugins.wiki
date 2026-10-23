@@ -39,8 +39,8 @@ Json viewer (features an independent text scaling control):
 ## Settings
 
 Plugin Interop:
-*   Share data for known systems: controls if Archivist sends records for known systems via the plugin message bus to plugins who may want to re-hydrate data from these records.
-*   Auto-fetch data for "well-known" bubble systems from Spansh: In systems which are very close to the core systems with a power presence or a navigation beacon, data is auto-fetched from Spansh, journals are synthesized from the Spansh data and shared via plugin message (if sharing is enabled).
+*   Share data for known systems: controls if Archivist sends records for known systems via the plugin message bus to plugins who may want to re-hydrate data from these records or via Journal events to all plugins (method determined by a setting).
+*   Auto-fetch data for "well-known" bubble systems from Spansh: In systems which are very close to the core systems with a power presence or a navigation beacon, data is auto-fetched from Spansh, journals are synthesized from the Spansh data and shared via plugin message or Journal events (if enabled, method determined by a setting).
 
 UI:
 *   Json viewer font size: Specifies the default size of the font used in the viewer.
@@ -51,11 +51,18 @@ Updates:
 
 ## Tips
 
-*   Resending records can have undesired side-effects; use with caution. It can spawn dozens of notifications and mess up stored data for other plugins. I recommend disabling (using the checkboxes in Core's plugin list) any plugins you don't want results from and maybe even disabling notifications. You may have to re-read all to fix things after resending records. For example, StatScanner may tally an additional undiscovered system if you replay the journal events for an undiscovered system. Your mileage may vary.
-    *   In fact, consider disabling Archivist itself as well! It will still be able to send data.
+*   Resending records via journal events can have undesired side-effects; use with caution. It can spawn dozens of notifications and mess up stored data for other plugins. I recommend disabling (using the checkboxes in Core's plugin list) any plugins you don't want results from and maybe even disabling notifications. You may have to re-read all to fix things after resending records. For example, StatScanner may tally an additional undiscovered system if you replay the journal events for an undiscovered system. Your mileage may vary.
     *   Resending journal events via Core with Explorer still enabled is a great way of testing and debugging Custom Criteria! I recommend finding 2 or more systems to test with and cycling between them to simulate travel from one system to another.
 
 # Changelog
+
+## Release notes: v1.5.0.26296 (beta) - Oct 23, 2026
+
+* UI fixes.
+* Performance improvements around journal replay (now done on a worker thread, not the UI thread). This caused awful slow repaints in other plugins, notably Aggregator.
+* Experimental auto-sharing via journal events (use with caution, but the idea here is in the bubble there are no journals generated because the systems are well known unless you explicitly scan a beacon or FSS; this option synthesizes journals from Spansh and replays them via the journal to generate events from all plugins).
+* Enable caching and searching of synthesized journal data from unvisited systems (largely for testing plugins and custom criteria).
+* Other bug fixes.
 
 ## Release notes: v1.4.0.26035-beta - Feb 3, 2026
 
