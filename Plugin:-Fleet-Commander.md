@@ -5,7 +5,7 @@ This plugin is an essential assistant for Carrier owners who regularly move thei
 *   Supports Spansh Carrier route plotting and injects the next jump into the system clipboard after jump cooldown ends.
 *   Supports multiple commanders with carriers and squadron carriers.
 *   Provides on-screen countdowns (for jump and cooldown) which can be popped out into a resizable window (which remembers its size and position) by right-clicking on the carrier name in the countdown window.
-*   Is fully [themable](https://observatory.xjph.net/usage/themes).
+*   Is fully [themable](https://observatory.xjph.net/usage/themes). See my themes [here](https://github.com/fredjk-gh/ObservatoryExtras/tree/main/Themes).
 *   Beta: Provides inventory viewer to help track what's on the carrier. You can edit the inventory content and this is necessary because there are too many ways for the content to get out of sync due to data missing in the journal.
 
 ![Screenshot 2026-04-25 150354](https://github.com/user-attachments/assets/15993ed9-6c59-4ef6-a23d-7b307da31d60)
@@ -38,6 +38,16 @@ While implementing Spansh route support, I discovered several other inconsistenc
 As part of of the [Vanguards release](https://www.elitedangerous.com/update-notes/4-2-0-0) (Aug. 19, 2025), Squadron carriers were added to the game. While they function much like player-owned carriers, they have different limits and the journal data for them is even less consistent. However, there are now CarrierLocation journale events emitted at game load which at least improve our knowledge about where a carrier is. However, cargo space usage and other data is even less available (there is still no Carrier inventory type of event). There are additional Squadron events and Squadron Carrier events with this release.
 
 # Changelog
+
+## Release notes: v1.5.0.26296 - Oct. 23, 2026
+
+* Significant improvements to handling of squadrons and squadron membership. Handles cleanup of no longer relevant data (old squadrons, etc).
+* Added support for handling carrier decommissions. This will remove no longer in-service carriers from the UI.
+* Fixed https://github.com/fredjk-gh/ObservatoryPlugins/issues/10 and https://github.com/fredjk-gh/ObservatoryPlugins/issues/11.
+* Fixed: Restarting ObsCore during a jump countdown would not resume after re-loading.
+* Fixed fuel usage estimate calculation bug (which caused consistently low fuel usage values).
+* Inventory view layout fixes (some labels were being cut off) and added more instructions/help to help with the usage of DataGridView for editing inventory.
+* Other bug fixes.
 
 ## Release notes: v1.4.0.26035-beta - Feb. 3, 2026
 
