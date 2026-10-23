@@ -1,3 +1,5 @@
+This plugin is deprecated. This functionality (and any future functionality) has been moved to [Helm](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Helm).
+
 Prospector is a helpful miner's tool, assisting you through the entire prospecting and mining workflow. Features include:
 
 *  A configurable list of commodities you are looking for in settings.
@@ -18,6 +20,7 @@ None yet.
 
 # Changelog
 
+The below release is the final release of Prospector. This functionality (and any future functionality) has been moved to [Helm](https://github.com/fredjk-gh/ObservatoryPlugins/wiki/Plugin:-Helm).
 ## Release notes: v1.4.0.26035 - Feb. 3, 2026
 
 New functionality:
