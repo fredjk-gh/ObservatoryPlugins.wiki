@@ -39,7 +39,7 @@ As part of of the [Vanguards release](https://www.elitedangerous.com/update-note
 
 # Changelog
 
-## Release notes: v1.5.0.26296 - Oct. 23, 2026
+## Release notes: v1.5.0.26296 (beta) - Oct. 23, 2026
 
 * Significant improvements to handling of squadrons and squadron membership. Handles cleanup of no longer relevant data (old squadrons, etc).
 * Added support for handling carrier decommissions. This will remove no longer in-service carriers from the UI.
