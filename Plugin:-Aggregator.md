@@ -48,7 +48,7 @@ The "Interest Tracking" column allows you to mark notifications with intent to v
 
 # Changelog
 
-## Release notes: v1.5.0.26296 (beta) - Oct 23, 2026
+## Release notes: v1.5.0.26296 - Oct 23, 2026
 
 * Add support for Planetary Mining signals.
 * Rendering performance improvements.
