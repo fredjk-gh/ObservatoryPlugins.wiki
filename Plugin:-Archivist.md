@@ -56,7 +56,7 @@ Updates:
 
 # Changelog
 
-## Release notes: v1.5.0.26296 (beta) - Oct 23, 2026
+## Release notes: v1.5.0.26296 - Oct 23, 2026
 
 * UI fixes.
 * Performance improvements around journal replay (now done on a worker thread, not the UI thread). This caused awful slow repaints in other plugins, notably Aggregator.
