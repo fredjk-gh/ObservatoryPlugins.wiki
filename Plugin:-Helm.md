@@ -44,7 +44,7 @@ There are tooltips for many things, please explore them!
 
 # Changelog
 
-## Release notes: v1.5.0.26296 (beta) - Oct 23, 2026
+## Release notes: v1.5.0.26296 - Oct 23, 2026
 
 * Significant improvements to Cargo card: Now shows two tabs -- for Ship and SRV (multiple active SRVs are not supported).
 * Prospectors card: considerably improved to have functionality on par with the Prospector plugin. Unfortunately, there is no Rhino-related data in the journal at this time, so this is still ship-based mining only. Oh, and it actually works now, too.
