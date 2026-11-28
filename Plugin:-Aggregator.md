@@ -48,6 +48,10 @@ The "Interest Tracking" column allows you to mark notifications with intent to v
 
 # Changelog
 
+## Release notes: v1.5.1.26332 - Nov 27, 2026
+
+Minor bugfix to correctly display planetary mining locations if you've visited the system prior to the Rhino release.
+
 ## Release notes: v1.5.0.26296 - Oct 23, 2026
 
 * Add support for Planetary Mining signals.
