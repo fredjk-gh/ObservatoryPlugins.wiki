@@ -44,6 +44,10 @@ There are tooltips for many things, please explore them!
 
 # Changelog
 
+## Release notes: v1.5.1.26332 - Nov 27, 2026
+
+Minor bug fixes: Fix low fuel alert, route clearing at end of route.
+
 ## Release notes: v1.5.0.26296 - Oct 23, 2026
 
 * Significant improvements to Cargo card: Now shows two tabs -- for Ship and SRV (multiple active SRVs are not supported).
