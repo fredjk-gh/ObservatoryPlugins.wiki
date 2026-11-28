@@ -39,6 +39,10 @@ As part of of the [Vanguards release](https://www.elitedangerous.com/update-note
 
 # Changelog
 
+## Release notes: v1.5.1.26332 - Nov 27, 2026
+
+Bug fix: Spansh recently changed the output format of the fleet carrier router and it broke route plotting.
+
 ## Release notes: v1.5.0.26296 - Oct. 23, 2026
 
 * Significant improvements to handling of squadrons and squadron membership. Handles cleanup of no longer relevant data (old squadrons, etc).
